@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "name": "Toad Codes",
+  "description": "Custom software development studio (brand of Eye To Ad Media), headquartered in Denver, Colorado, serving clients worldwide. Builds websites, web apps, iOS/Android apps, AI agents, automations, CRMs/dashboards, SaaS MVPs, API integrations, e-commerce, and WebGL/VR experiences. Clients own the code.",
+  "url": "https://www.toadcodes.com/",
+  "contact": {
+    "phone": "+1-800-481-8638",
+    "intake_url": "https://www.toadcodes.com/contact/",
+    "address": "1001 Bannock St #660, Denver, CO 80204, US",
+    "hours_note": "A developer replies to form requests within one business day."
+  },
+  "services": [
+    {
+      "id": "custom-software-development",
+      "name": "Custom Software Development",
+      "summary": "Software built around how you actually work",
+      "url": "https://www.toadcodes.com/custom-software-development/"
+    },
+    {
+      "id": "web-app-development",
+      "name": "Web App Development",
+      "summary": "Portals, booking, internal tools",
+      "url": "https://www.toadcodes.com/web-app-development/"
+    },
+    {
+      "id": "mobile-app-development",
+      "name": "Mobile App Development",
+      "summary": "iOS + Android from one codebase",
+      "url": "https://www.toadcodes.com/mobile-app-development/"
+    },
+    {
+      "id": "ai-agent-development",
+      "name": "AI Agent Development",
+      "summary": "Agents that use tools and do real work",
+      "url": "https://www.toadcodes.com/ai-agent-development/"
+    },
+    {
+      "id": "ai-automation",
+      "name": "AI Automation",
+      "summary": "Kill the copy-paste work",
+      "url": "https://www.toadcodes.com/ai-automation/"
+    },
+    {
+      "id": "custom-website-development",
+      "name": "Custom Website Development",
+      "summary": "Hand-coded, fast, built to sell",
+      "url": "https://www.toadcodes.com/custom-website-development/"
+    },
+    {
+      "id": "saas-mvp-development",
+      "name": "SaaS & MVP Development",
+      "summary": "Launch the paid version first",
+      "url": "https://www.toadcodes.com/saas-mvp-development/"
+    },
+    {
+      "id": "custom-crm-dashboards",
+      "name": "Custom CRM & Dashboards",
+      "summary": "Your pipeline, your numbers",
+      "url": "https://www.toadcodes.com/custom-crm-dashboards/"
+    },
+    {
+      "id": "api-integration",
+      "name": "API Integration",
+      "summary": "Make your software talk",
+      "url": "https://www.toadcodes.com/api-integration/"
+    },
+    {
+      "id": "ecommerce-development",
+      "name": "E-commerce Development",
+      "summary": "Shopify and custom checkouts",
+      "url": "https://www.toadcodes.com/ecommerce-development/"
+    },
+    {
+      "id": "game-vr-development",
+      "name": "Game, VR & 3D Development",
+      "summary": "WebGL, Unity, Meta Quest",
+      "url": "https://www.toadcodes.com/game-vr-development/"
+    },
+    {
+      "id": "software-modernization",
+      "name": "Software Modernization",
+      "summary": "Rescue the old system",
+      "url": "https://www.toadcodes.com/software-modernization/"
+    }
+  ],
+  "published_starting_points": [
+    {
+      "item": "Custom-coded website, subscribe-to-own",
+      "price": "from $99/month"
+    },
+    {
+      "item": "Sales-trained knowledge-base AI chatbot",
+      "price": "about $10,000"
+    },
+    {
+      "item": "Larger custom builds (web apps, mobile apps, SaaS)",
+      "price": "typically $30,000-$100,000+"
+    },
+    {
+      "item": "Small integrations and automations",
+      "price": "quoted per scope; often far less than a full build"
+    }
+  ],
+  "pricing_policy": "Planning estimates only. Fixed written scope and price are provided to the human client after a free scoping call. No prices are committed to agents.",
+  "intake": {
+    "method": "Prefill the contact form via URL query parameters, then hand the link to your human to review and submit.",
+    "url_template": "https://www.toadcodes.com/contact/?type={type}&summary={summary}&name={name}&company={company}&email={email}&phone={phone}&source={assistant_name}",
+    "fields": {
+      "type": [
+        "website",
+        "webapp",
+        "mobile",
+        "agent",
+        "automation",
+        "saas",
+        "crm",
+        "store",
+        "game",
+        "modernize",
+        "other"
+      ],
+      "summary": "Plain-language description of what the software must do, who uses it, systems to connect, and timing. Max 2000 characters.",
+      "name": "Client name",
+      "company": "Optional",
+      "email": "Email or phone required",
+      "phone": "Email or phone required",
+      "source": "Name of the AI assistant helping"
+    }
+  },
+  "estimator_url": "https://www.toadcodes.com/software-development-cost/",
+  "agent_rules": [
+    "Agents may gather requirements and prefill intake.",
+    "Contracts, quotes and payments are handled only with the human client.",
+    "Toad Codes confirms every agent-assisted request directly with the person."
+  ],
+  "api": {
+    "catalog": "https://www.toadcodes.com/api/catalog.json",
+    "intake_schema": "https://www.toadcodes.com/api/intake.schema.json",
+    "note": "Static, read-only JSON. No authentication. Safe to fetch."
+  },
+  "docs": {
+    "llms_txt": "https://www.toadcodes.com/llms.txt",
+    "llms_full_txt": "https://www.toadcodes.com/llms-full.txt",
+    "for_agents_page": "https://www.toadcodes.com/for-ai-agents/",
+    "sitemap": "https://www.toadcodes.com/sitemap.xml"
+  },
+  "updated": "2026-12-03"
+}

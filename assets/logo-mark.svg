@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Toad Codes">
+  <ellipse cx="32" cy="40" rx="27" ry="19" fill="#22c55e"/>
+  <circle cx="19" cy="22" r="11" fill="#22c55e"/>
+  <circle cx="45" cy="22" r="11" fill="#22c55e"/>
+  <ellipse cx="32" cy="46" rx="18" ry="9" fill="#bbf7d0" opacity=".55"/>
+  <circle cx="19" cy="21" r="7" fill="#fff"/>
+  <circle cx="45" cy="21" r="7" fill="#fff"/>
+  <circle cx="20.5" cy="21.5" r="3.6" fill="#0f1f17"/>
+  <circle cx="46.5" cy="21.5" r="3.6" fill="#0f1f17"/>
+  <circle cx="21.6" cy="20.2" r="1.1" fill="#fff"/>
+  <circle cx="47.6" cy="20.2" r="1.1" fill="#fff"/>
+  <circle cx="12" cy="40" r="3.2" fill="#ff4fa3" opacity=".7"/>
+  <circle cx="52" cy="40" r="3.2" fill="#ff4fa3" opacity=".7"/>
+  <g fill="none" stroke="#0f1f17" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 35l-6 5 6 5"/>
+    <path d="M35 33l-6 14"/>
+    <path d="M39 35l6 5-6 5"/>
+  </g>
+</svg>

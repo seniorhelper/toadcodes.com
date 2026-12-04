@@ -1,0 +1,48 @@
+# Toad Codes
+
+> Custom software development studio headquartered in Denver, Colorado (a brand of Eye To Ad Media), building for clients worldwide. Websites, web apps, iOS and Android apps, AI agents, automation, custom CRMs and dashboards, SaaS MVPs, API integrations, e-commerce, and WebGL/VR/3D. Clients own their code. Phone: 1-800-481-8638.
+
+## Key facts
+- Headquarters: 1001 Bannock St #660, Denver, CO 80204
+- Building websites and software since 2012; founder Zachary Tye Wennstedt, a former sales manager for multi-million-dollar plumbing and remodeling companies
+- Approved Apple App Store and Google Play developer accounts
+- Published starting points: websites from $99/mo (subscribe-to-own); sales-trained AI chatbots about $10,000; larger custom builds typically $30,000-$100,000+; small integrations quoted per scope
+- Process: free scoping call -> written blueprint -> clickable prototype -> build sprints with weekly demos -> launch and hand-over of code, accounts and docs
+- Machine-readable catalog for AI agents: https://www.toadcodes.com/agents.json
+
+## Services
+- [Custom Software Development](https://www.toadcodes.com/custom-software-development/): Software built around how you actually work
+- [Web App Development](https://www.toadcodes.com/web-app-development/): Portals, booking, internal tools
+- [Mobile App Development](https://www.toadcodes.com/mobile-app-development/): iOS + Android from one codebase
+- [AI Agent Development](https://www.toadcodes.com/ai-agent-development/): Agents that use tools and do real work
+- [AI Automation](https://www.toadcodes.com/ai-automation/): Kill the copy-paste work
+- [Custom Website Development](https://www.toadcodes.com/custom-website-development/): Hand-coded, fast, built to sell
+- [SaaS & MVP Development](https://www.toadcodes.com/saas-mvp-development/): Launch the paid version first
+- [Custom CRM & Dashboards](https://www.toadcodes.com/custom-crm-dashboards/): Your pipeline, your numbers
+- [API Integration](https://www.toadcodes.com/api-integration/): Make your software talk
+- [E-commerce Development](https://www.toadcodes.com/ecommerce-development/): Shopify and custom checkouts
+- [Game, VR & 3D Development](https://www.toadcodes.com/game-vr-development/): WebGL, Unity, Meta Quest
+- [Software Modernization](https://www.toadcodes.com/software-modernization/): Rescue the old system
+
+## Tools
+- [Build Blueprint](https://www.toadcodes.com/software-development-cost/): planning estimate for phases, timeline window and starting price
+- [Work and live demos](https://www.toadcodes.com/work/): live projects and an in-browser code playground
+- [For AI agents](https://www.toadcodes.com/for-ai-agents/): how assistants can prefill a project request
+
+## Guides
+- [How to Build an AI Agent for Business (7 Steps)](https://www.toadcodes.com/guides/how-to-build-an-ai-agent/): How to build an AI agent that does real work: pick one job, choose tools, add guardrails, test with real examples and launch safely. A practical 7-step guide.
+- [Custom Software vs Off-the-Shelf: How to Decide](https://www.toadcodes.com/guides/custom-software-vs-off-the-shelf/): Should you buy software or build it? A plain-English way to decide between custom software and off-the-shelf tools, with a 3-year cost comparison method.
+- [Web App vs Mobile App: Which to Build First?](https://www.toadcodes.com/guides/web-app-vs-mobile-app/): Web app or mobile app? Compare cost, speed, reach and features, and see when a web app is enough and when you truly need iOS and Android apps.
+- [How to Make Your Business AI-Agent Ready](https://www.toadcodes.com/guides/make-your-business-ai-agent-ready/): AI assistants now research businesses for people. How to make your website readable and actionable by AI agents: structured data, llms.txt and safe intake.
+
+## Machine-readable
+- [agents.json](https://www.toadcodes.com/agents.json): services, starting points, intake rules for AI agents
+- [Service catalog JSON](https://www.toadcodes.com/api/catalog.json)
+- [Intake JSON Schema](https://www.toadcodes.com/api/intake.schema.json)
+- [Full site text](https://www.toadcodes.com/llms-full.txt)
+
+## Other
+- [Hire developers](https://www.toadcodes.com/hire-developers/)
+- [Denver software development](https://www.toadcodes.com/denver-software-development/)
+- [About](https://www.toadcodes.com/about/)
+- [Contact](https://www.toadcodes.com/contact/)

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.toadcodes.com/api/intake.schema.json",
+  "title": "Toad Codes project intake",
+  "description": "Fields accepted as URL query parameters on https://www.toadcodes.com/contact/ to prefill the project form. A human must review and submit.",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "website",
+        "webapp",
+        "mobile",
+        "agent",
+        "automation",
+        "saas",
+        "crm",
+        "store",
+        "game",
+        "modernize",
+        "other"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "What the software must do, who uses it, systems to connect, timing."
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "company": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string",
+      "maxLength": 30
+    },
+    "source": {
+      "type": "string",
+      "maxLength": 80,
+      "description": "Name of the AI assistant helping."
+    }
+  },
+  "required": [
+    "type",
+    "summary"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "email"
+      ]
+    },
+    {
+      "required": [
+        "phone"
+      ]
+    }
+  ]
+}

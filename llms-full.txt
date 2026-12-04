@@ -1,0 +1,2579 @@
+# Toad Codes — full site text
+
+> Plain-text copy of every page on https://www.toadcodes.com for AI models. Phone 1-800-481-8638. Catalog: https://www.toadcodes.com/agents.json
+
+
+---
+URL: https://www.toadcodes.com/
+
+Toad Codes · Custom software studio
+
+# Custom Software Development That Ships.
+
+Websites, apps, AI agents and the code in between — hand-built, fast, and yours to own.
+
+const ship = true;
+agent.run(task)
+<App />
+
+Try it — no signup
+
+## Tell the toad what to build.
+
+Type your idea the way you'd say it out loud. The terminal sketches the build type, the leanest stack and what we'd ship first. It runs right here in your browser.
+
+This is a taste of the full Build Blueprint
+ — phases, timeline window and starting price, in two minutes.
+
+toad@codes — blueprint.sh
+
+Toad Codes build terminal v1.0
+Type an idea below, or tap an example.
+
+Toad Codes is a custom software development studio headquartered in Denver. We design and code websites, web apps, mobile apps, AI agents, automations and integrations for businesses, founders and the AI assistants that work for them — and the client owns the code.
+
+What we code
+
+## Any kind of software. One team that answers the phone.
+Pick the closest match. If your idea doesn't fit a box, that's normal — most good software doesn't.
+
+{ }
+
+### Custom Software Development
+Software built around how you actually work
+See how 
+
+### Web App Development
+Portals, booking, internal tools
+See how 
+
+[ ]
+
+### Mobile App Development
+iOS + Android from one codebase
+See how 
+
+AI
+
+### AI Agent Development
+Agents that use tools and do real work
+See how 
+
+↻
+
+### AI Automation
+Kill the copy-paste work
+See how 
+
+www
+
+### Custom Website Development
+Hand-coded, fast, built to sell
+See how 
+
+$_
+
+### SaaS & MVP Development
+Launch the paid version first
+See how 
+
+▤
+
+### Custom CRM & Dashboards
+Your pipeline, your numbers
+See how 
+
+⇄
+
+### API Integration
+Make your software talk
+See how 
+
+🛒
+
+### E-commerce Development
+Shopify and custom checkouts
+See how 
+
+3D
+
+### Game, VR & 3D Development
+WebGL, Unity, Meta Quest
+See how 
+
+⟲
+
+### Software Modernization
+Rescue the old system
+See how 
+
+Why Toad Codes
+
+## Five things most dev shops can't say.
+
+▶
+
+### You can run our code right here
+The terminal above, the Build Blueprint
+ and the live playground
+ are real software on this site. You don't have to take our word for it — you can test it.
+
+🤖
+
+### Built for humans and their AI agents
+Our services are published in a machine-readable catalog
+ so AI assistants can scope a project for you. Hardly any dev shop does this yet.
+
+🔑
+
+### Owned, not rented
+Your repository, your hosting accounts, your domain, your documentation. Websites can even be subscribe-to-own
+ from $99/mo.
+
+$
+
+### Built by people who've sold for a living
+Our founder ran sales teams for multi-million-dollar plumbing and remodeling companies before writing code full time. Software here gets judged on whether it makes or saves money.
+
+📏
+
+### Published starting points
+No "contact us for pricing" maze. We publish where projects start and give you a fixed scope before any coding begins.
+
+🧪
+
+### We test on ourselves first
+We run our own businesses on the tools we build — lead systems, chat assistants, 3D worlds — before we sell the pattern to anyone else.
+
+Show, don't tell
+
+## Real code from real builds.
+Short excerpts in the languages we ship most. Clean, commented, and readable by the next developer — including yours.
+
+Python · AI agent
+agent.py
+
+TypeScript · web app
+leads.ts
+
+SQL · data model
+schema.sql
+
+React Native · mobile
+App.tsx
+
+Live builds
+
+## Go click around things we've shipped.
+Every tile below is a live site you can open right now — 3D worlds, web apps and interactive tools.
+
+World VR Mall
+WebGL · three.js · VRWalk-in 3D shopping mall in the browserworldvrmall.com ↗
+
+VR Flying Simulator
+3D physics · AI tutorBrowser flight simulator with a coaching botvrflyingsimulator.com ↗
+
+The VR Galaxy
+WebGL · procedural artFifteen original planets to explorethevrgalaxy.com ↗
+
+86400365
+Web app · goal trackingDaily 86,400-second countdown + goals app86400365.com ↗
+
+My Sales Help
+Interactive toolsObjection engine, sales games and trainingmysaleshelp.com ↗
+
+Eye To Ad Media
+Static build · schema · AI chat100+ page static site with custom chat assistanteyetoad.com ↗
+
+See all work + the code playground 
+
+How a build works
+
+## Five hops from idea to launch.
+
+### Scope call
+30 minutes with a developer. We ask what it has to do and who uses it.
+
+### Blueprint
+A written plan with phases, stack and a fixed scope. Yours to keep either way.
+
+### Prototype
+Clickable screens before heavy coding, so changes are cheap.
+
+### Build sprints
+Working software on a staging link every week or two.
+
+### Launch & hand over
+Testing, launch, then your code, accounts and docs.
+
+Before you build
+
+## Guides that save you money.
+
+AI agents
+
+### How to build an AI agent (7 steps)
+One job, few tools, real tests, human approval.
+Read →
+
+Strategy
+
+### Custom software vs off-the-shelf
+The 90% test and a three-year cost comparison.
+Read →
+
+Planning
+
+### Web app vs mobile app
+Which to build first, and how to get both without paying twice.
+Read →
+
+Agentic web
+
+### Make your business AI-agent ready
+Five layers that help assistants get you right.
+Read →
+
+Start here
+
+## Tell us the problem. We'll tell you the build.
+
+A developer reads every request — not a sales bot. You'll get a straight answer on how we'd build it, roughly how long it takes and where it would start on price.
+
+- Free scoping call and written blueprint
+- Fixed scope before coding starts
+- Weekly demos on a staging link
+- Your code, your accounts, your docs
+Rather talk? Call 1-800-481-8638
+.
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What kind of software can Toad Codes build?**
+Websites, web applications, iOS and Android apps, AI agents and chatbots, automations, CRMs and dashboards, SaaS products, API integrations, online stores, and browser games, VR and 3D experiences. If it runs on a screen or talks to another system, we can scope it.
+
+**How much does custom software development cost?**
+It depends on scope. Websites start at $99/mo on our subscribe-to-own plan, sales-trained AI chatbots run about $10,000, and larger custom builds typically land between $30,000 and $100,000+. Small automations and integrations are often far less. Use the Build Blueprint
+ for a planning estimate, then we quote a fixed scope.
+
+**Do I own the code?**
+Yes. When the build is paid for, the code, the accounts and the documentation are yours. We don't lock you into a platform you can't leave.
+
+**Can you work with an AI agent instead of a person?**
+Yes. We publish a machine-readable service catalog at /agents.json
+ and an intake guide for AI agents
+, so an assistant can describe your project, prefill our form and hand it to you to send.
+
+**Where are you located?**
+We're headquartered in Denver, Colorado, and build for clients across the US and worldwide. Calls, screen shares and staging links make location a non-issue.
+
+**How fast can you start?**
+Scoping calls usually happen within a few business days. Small builds can start right after the blueprint is approved; larger builds start with a clickable prototype so you see the product before the heavy coding begins.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/custom-software-development/
+
+Custom software development services
+
+# Software That Fits Your
+ Business.
+Stop bending your team around off-the-shelf tools. We build the one that works the way you do.
+
+workflow.fit(you)
+export default App
+SELECT * FROM wins
+
+Custom software development means designing and coding software for one business's exact workflow instead of renting a generic tool. Toad Codes scopes the job on a free call, writes a fixed-scope blueprint, builds in short sprints with weekly demos, and hands over the code, accounts and documentation when it's paid for.
+
+What we build
+
+## Custom software development services, by problem
+Most projects start as one of these. Many end up as two or three working together.
+
+▤
+
+### Internal tools
+Job boards, inventory trackers, approval queues, scheduling screens — the spreadsheet your team outgrew, rebuilt as real software.
+
+🔐
+
+### Client portals
+Logins where customers see their orders, files, invoices and project status without calling you.
+
+↻
+
+### Workflow automation
+Rules, timers and AI steps that move work forward on their own and alert a human when needed.
+
+⇄
+
+### Systems that talk
+Your CRM, accounting, website and phone system finally sharing data instead of being retyped.
+
+📊
+
+### Reporting
+One screen with the numbers you actually run the business on, refreshed automatically.
+
+📱
+
+### Field and mobile apps
+Phone apps for crews, reps and drivers that work with bad signal and sync later.
+
+Build vs buy
+
+## Should you buy software or build it?
+We'll tell you to buy when buying is right. A quick gut check:
+
+### Buy off-the-shelf when…
+
+- The process is standard (payroll, email, basic bookkeeping)
+- A tool already does 90% of what you need
+- Nobody on your team is fighting it daily
+
+### Build custom when…
+
+- The way you work is your competitive edge
+- You're paying for five tools glued together with copy-paste
+- Per-seat pricing grows faster than you do
+- You need data no vendor will let you own
+
+Under the hood
+
+## Rules your team agreed on, enforced by code.
+Most custom software is business rules written down precisely. Here a purchase approval flow auto-approves small spends and routes big ones to the right owner — the kind of logic that lives in someone's head until it's coded.
+Every build gets readable code, tests on the parts that move money, and a README your next developer can follow.
+
+TypeScript · approval workflow
+approvals.ts
+
+Compare
+
+## Off-the-shelf vs agency vs Toad Codes
+
+ | Off-the-shelf SaaS | Big agency | Toad Codes | 
+Fits your workflow | Partly — you adapt to it | Yes | Yes | 
+Who owns the code | The vendor | Usually you | You, always | 
+Cost over 3 years | Per-seat fees forever | Large retainers | Fixed scope + optional support | 
+Who you talk to | Support ticket | Account manager | The developer building it | 
+
+The honest part
+
+## What custom software development really costs
+Small tools and integrations are often far less than people expect. Our larger custom builds run roughly $30,000 to $100,000+, and we publish that so you can decide early whether to talk. Every project gets a fixed scope in writing before coding starts — no open-ended hourly meter.
+Not sure where yours lands? Run the Build Blueprint
+ for a planning estimate in two minutes.
+
+## Custom software for small business
+You don't need a hundred employees to justify custom software. If five people lose an hour a day to copy-paste, that's over a thousand hours a year. The right tool pays for itself by giving that time back — and it never raises your per-seat price.
+
+### Related builds
+
+- Web App Development
+
+- AI Automation
+
+- Custom CRM & Dashboards
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is custom software development?**
+Designing and coding software for one organization's specific needs, instead of licensing a general product. You get exactly the features you need and you own the result.
+
+**How long does custom software take to build?**
+Small tools take a few weeks. Typical business applications take two to four months. Bigger platforms are delivered in releases so you're using the first part while the rest is built.
+
+**Do you build custom software for small businesses?**
+Yes — it's most of what we do. We size the build to the problem, and we'll tell you when an existing tool is the smarter buy.
+
+**Who maintains the software after launch?**
+You choose. We offer optional support plans, or we hand everything to your team with documentation. The code is yours either way.
+
+**Can you take over software another developer started?**
+Yes. We start with a code review and an honest report on what to keep, fix or rebuild before quoting anything.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/web-app-development/
+
+Web application development
+
+# Web Apps People Actually
+ Use.
+Portals, booking systems and internal tools that load fast, work on any device and don't need a manual.
+
+fetch('/api/jobs')
+useState(true)
+<Dashboard />
+
+Web app development is building software that runs in a browser — like a client portal, booking system or internal dashboard — so it works on any computer or phone without installs. Toad Codes builds custom web applications in TypeScript with secure logins, role permissions and a database you own.
+
+Typical web apps
+
+## Custom web application development for real workflows
+If your team lives in tabs and spreadsheets, one of these is probably hiding in there.
+
+📅
+
+### Booking & scheduling
+Calendars, deposits, reminders and rescheduling that sync with the tools you already use.
+
+🔐
+
+### Customer portals
+Self-serve accounts for orders, documents, invoices and support requests.
+
+🧰
+
+### Internal tools
+Admin screens, job tracking, inventory and approvals built for your team's exact steps.
+
+🏪
+
+### Marketplaces
+Two-sided platforms with listings, messaging, reviews and payouts.
+
+📊
+
+### Dashboards
+Live numbers from your systems on one screen, with alerts when something slips.
+
+☁
+
+### SaaS products
+Multi-tenant apps with billing, built to sell — see SaaS & MVP
+.
+
+Our default stack
+
+## Boring, proven technology — on purpose.
+We pick tools your next developer will recognize, not whatever trended last month.
+
+TypeScriptFront end + API, one language, fewer bugs
+
+PostgresThe database that just doesn't lose data
+
+Auth + rolesWho can see and change what, logged
+
+CI + testsEvery change checked before it ships
+
+Under the hood
+
+## The details that keep web apps from breaking.
+Two customers clicking the same appointment at the same second is how cheap booking apps double-book. A database transaction with a row lock makes it impossible. That's the level of care we put into the parts that touch money and schedules.
+
+TypeScript · API route
+bookings.ts
+
+Compare
+
+## No-code builder vs a custom web app
+
+ | No-code builder | Toad Codes custom web app | 
+Speed to first version | Fast | Fast for one workflow, then compounding | 
+Hits a wall when… | Logic or data gets complex | It doesn't — it's real code | 
+Monthly cost as you grow | Rises with users and records | Hosting only | 
+Can you move it | Rarely | Anywhere | 
+
+The honest part
+
+## How we approach web application development
+We build the core workflow end to end for one type of user first — say, a customer booking and paying — and put it on a staging link you can click. Then we widen it. You see progress every week instead of a big reveal at the end.
+
+### Web app vs mobile app?
+Start with a web app most of the time. It works on every device, updates instantly and costs less. Add a mobile app
+ when you need push notifications, offline use or the camera and GPS in ways a browser can't handle well.
+
+### Related builds
+
+- Custom Software Development
+
+- SaaS & MVP Development
+
+- Custom CRM & Dashboards
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is a web app?**
+Software that runs in a web browser and does work — logins, data, actions — rather than just showing information like a website does.
+
+**How much does web app development cost?**
+It depends on screens, user types and integrations. Simple internal tools can be modest; larger custom builds run roughly $30,000–$100,000+. The Build Blueprint
+ gives a planning range.
+
+**Will my web app work on phones?**
+Yes. Everything we build is responsive and tested on real phones. It can also be installable from the browser as a progressive web app.
+
+**Where is the web app hosted?**
+On your own cloud account, so you control it. We set it up, document it and can manage it for you if you prefer.
+
+**Is a web application secure?**
+Security is designed in: hashed passwords, role permissions, audit logs, encrypted connections, and dependency updates. We review the risky paths before launch.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/mobile-app-development/
+
+iOS + Android app development
+
+# One App. Both
+ Stores.
+iOS and Android from a single codebase — designed, built, tested on real phones and published for you.
+
+<FlatList />
+push.notify(user)
+flutter build ios
+
+Mobile app development is designing, coding and publishing apps for iPhone and Android. Toad Codes builds cross-platform apps with React Native or Flutter so one codebase ships to both stores, and we publish through approved Apple App Store and Google Play developer accounts.
+
+What we build
+
+## Apps for customers, crews and teams
+The best apps do one job people repeat every day. We find that job first.
+
+🛍
+
+### Customer apps
+Ordering, booking, loyalty and account apps that bring customers back without paying for ads.
+
+🚚
+
+### Field & crew apps
+Job lists, photos, signatures and checklists that work offline and sync when signal returns.
+
+🔔
+
+### Push-driven apps
+Reminders, alerts and updates that reach people on their lock screen.
+
+📍
+
+### Location apps
+Maps, check-ins, routing and geofenced triggers.
+
+🤖
+
+### AI-powered apps
+Chat, photo understanding and voice built on top of your data.
+
+🎮
+
+### Games & interactive
+Casual games and VR companions — see game & VR
+.
+
+React Native vs Flutter vs native
+
+## Which mobile framework is right?
+
+ | React Native | Flutter | Native (Swift / Kotlin) | 
+
+One codebase for both stores | Yes | Yes | No — two apps | 
+
+Shares code with your web app | Lots (TypeScript) | Little | None | 
+
+Pixel-perfect custom UI | Very good | Excellent | Excellent | 
+
+Heavy device features (AR, BLE) | Good with modules | Good with plugins | Best | 
+
+Usually our pick when… | You also have a web app | Design is the product | Hardware is the product | 
+
+We recommend per project — not per habit.
+
+Under the hood
+
+## Built for bad signal, small thumbs and real days.
+Field apps fail in basements and rural roads. We cache data on the phone, queue changes and sync when the connection comes back — and tell the user what's happening instead of spinning forever.
+
+React Native · offline-first screen
+JobsToday.tsx
+
+The honest part
+
+## Mobile app development cost
+App budgets swing on screens, logins, payments and how much happens offline. Larger custom app builds run roughly $30,000–$100,000+; focused apps can come in well under that. You get a fixed scope after a free scoping call, and the Build Blueprint
+ gives a planning window first.
+
+## We handle the app stores
+Store review is where many first apps stall. We prepare listings, privacy details, screenshots and review notes, and publish through approved Apple and Google Play developer accounts — or under your own developer account if you'd like the listing in your company's name.
+
+### Do you even need an app?
+If people won't open it weekly, a fast web app
+ may serve them better for less. We'll say so on the call.
+
+### Related builds
+
+- Web App Development
+
+- AI Agent Development
+
+- SaaS & MVP Development
+
+- Game, VR & 3D Development
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**How much does it cost to build a mobile app?**
+Focused apps can be modest; larger custom builds run roughly $30,000–$100,000+. Logins, payments, offline sync and integrations move the number most. We fix the scope before coding starts.
+
+**How long does mobile app development take?**
+A focused first release often takes 10–20 weeks including design, testing and store review. We ship a test build to your phone early so you can try it as it grows.
+
+**Do you build for both iPhone and Android?**
+Yes. We usually use React Native or Flutter so one codebase ships to both, which saves time and keeps features in sync.
+
+**Can you publish my app to the App Store and Google Play?**
+Yes. We handle store listings, privacy questionnaires and review. We can publish under your own developer account so you own the listing.
+
+**Can you update an app another company built?**
+Usually. We review the code first and tell you plainly whether to update it or rebuild.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/ai-agent-development/
+
+AI agent development
+
+# AI Agents That Do the Work.
+
+Not another chatbot. Agents that read, decide, use your tools — and ask a human before anything risky.
+
+tools.call('crm')
+if risky: ask_human()
+eval(score) > 0.9
+
+AI agent development is building software where a language model plans steps and uses tools — your CRM, inbox, calendar, documents — to finish a task, not just chat about it. Toad Codes builds custom AI agents with narrow jobs, approval gates for risky actions, and tests that measure whether the agent is actually right.
+
+Agents we build
+
+## Custom AI agents with one clear job each
+The agents that work in production are specific. "Do everything" agents are demos.
+
+⚡
+
+### Lead response agent
+Replies to new leads in seconds, asks qualifying questions and books the appointment on your calendar.
+
+📄
+
+### Document agent
+Reads invoices, contracts or forms, extracts the fields and files them where they belong.
+
+🎧
+
+### Support agent
+Answers from your own knowledge base, opens tickets and escalates angry or complex cases to a person.
+
+📈
+
+### Sales assistant
+Drafts follow-ups, updates CRM notes after calls and flags deals going quiet.
+
+🔎
+
+### Research agent
+Gathers and summarizes public information into a report your team can check.
+
+🧩
+
+### Agent + your software
+Connects to the tools you already pay for through their APIs — see integrations
+.
+
+Guardrails
+
+## How we keep AI agents from going rogue.
+An agent is only useful if you can trust it. These are standard on every agent we ship:
+
+### Least-privilege tools
+The agent gets only the actions its job needs. A support agent can read orders; it can't issue refunds unless you say so.
+
+### Human approval gates
+Money, deletions and outbound messages to new contacts pause for a person to approve.
+
+### Evaluation tests
+A test set of real examples is scored before launch and after every change, so "it seems fine" becomes a number.
+
+### Full action logs
+Every step, tool call and result is recorded so you can see why the agent did what it did.
+
+### Budget and step limits
+Hard caps on steps and spend per task so a loop can't run up a bill.
+
+### Graceful hand-off
+When it's unsure, it says so and routes to a human with the context attached.
+
+Under the hood
+
+## An agent is a loop with brakes.
+Strip away the hype and an AI agent is a loop: the model decides on a step, calls a tool, reads the result and decides again. The engineering is in the brakes — a budget cap, a step limit, approval for risky tools and a clean hand-off to a human.
+We build on the major model providers and keep your business logic separate, so you can switch models later without rewriting the agent.
+
+Python · tool-using agent with approval gate
+agent.py
+
+The honest part
+
+## What does it cost to build an AI agent?
+A sales-trained knowledge-base chatbot runs about $10,000. Agents that use several tools, work inside your CRM or process documents are scoped individually, and every agent includes the evaluation tests above. Model usage is billed by the provider to your own account, so you see exactly what it costs to run.
+
+## Can I build an AI agent myself?
+For personal use, yes — there are good tools for that. For an agent that touches customers, money or private data, the hard part isn't the prompt. It's permissions, testing, logging and what happens when it's wrong. That's the part we build.
+
+### Related builds
+
+- Web App Development
+
+- AI Automation
+
+- Custom CRM & Dashboards
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is an AI agent?**
+Software that uses an AI model to decide on steps and use tools — like searching your records, sending a draft or updating a CRM — to complete a task with limited supervision.
+
+**What's the difference between a chatbot and an AI agent?**
+A chatbot answers questions. An agent takes actions with your tools. Many good projects start as a chatbot and add actions once it has proven accurate.
+
+**How much does a custom AI agent cost?**
+A sales-trained knowledge-base chatbot runs about $10,000. Multi-tool agents are scoped after a free call. Model usage is billed to your own provider account.
+
+**Is my data used to train the AI?**
+We configure business API settings that don't use your data for model training, keep data in your own accounts, and send the model only what each task needs.
+
+**Which AI models do you use?**
+We build on the major commercial providers and keep the agent's logic portable, so you can switch models as prices and quality change.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/ai-automation/
+
+AI automation & process automation
+
+# Fire the Copy-Paste.
+
+We automate the repetitive work eating your team's week — and keep a human in charge of the judgment calls.
+
+cron('0 7 * * *')
+ai.extract(pdf)
+notify(owner)
+
+AI automation uses scheduled code, integrations and AI models to do repetitive business tasks — moving data between systems, reading documents, sending follow-ups — without a person retyping anything. Toad Codes builds custom business process automation that runs on your own accounts and alerts a human when judgment is needed.
+
+Common automations
+
+## Business process automation that pays for itself
+Start with whatever your team complains about every Monday.
+
+📥
+
+### Lead routing
+New leads from every source land in one place, get scored and go to the right person instantly.
+
+🧾
+
+### Invoice & document intake
+AI reads PDFs and emails, pulls the fields and files them in accounting — flagging anything odd.
+
+📧
+
+### Follow-up sequences
+Quote follow-ups, review requests and reminders sent on schedule, stopped when someone replies.
+
+🔁
+
+### Data sync
+Customer, order and inventory records kept in step across your tools.
+
+📊
+
+### Morning reports
+Yesterday's numbers in your inbox or phone at 7 a.m., no spreadsheet required.
+
+🚨
+
+### Exception alerts
+A text when a lead waits too long, a payment fails or stock runs low.
+
+Quick math
+
+## What is copy-paste costing you?
+Five people spending 45 minutes a day on manual data entry is about 940 hours a year. Here's how to estimate yours:
+
+people × minutesTime spent daily on the task
+
+× ~250Working days a year
+
+÷ 60 × wageYour yearly cost — before errors
+
+Then compare that to a one-time build. Most automations we're asked about clear that bar fast; when one doesn't, we say so.
+
+Under the hood
+
+## AI where it helps, rules where it matters.
+AI reads messy documents well. It should not be the last word on a $5,000 bill. Our automations pair AI extraction with plain rules — confidence thresholds, dollar limits — that send edge cases to a person.
+
+Python · AI document intake
+invoices.py
+
+Compare
+
+## No-code automation chains vs custom automation
+
+ | Zapier-style chains | Custom automation | 
+Setup speed | Very fast for simple steps | Fast for the core flow | 
+Complex logic and errors | Gets fragile | Handled in code, with retries | 
+Cost at volume | Per-task pricing climbs | Mostly flat hosting | 
+Visibility | Scattered across zaps | One log, one dashboard | 
+
+The honest part
+
+## Why hire an AI automation agency instead of DIY?
+Do-it-yourself tools are great for a few simple hand-offs. They get fragile when the process has branches, retries, documents or volume. We often keep a client's simple zaps and replace only the chains that keep breaking.
+
+## What automation costs
+Small automations and integrations are often far less than a full software build and are quoted per scope after a free call. Bigger systems with dashboards and agents are scoped like any custom software
+ project.
+
+### Related builds
+
+- AI Agent Development
+
+- Custom CRM & Dashboards
+
+- API Integration
+
+- Software Modernization
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is business process automation?**
+Using software to carry out repeatable business steps — like moving data, sending follow-ups or filing documents — automatically and consistently.
+
+**What tasks can AI automate?**
+Reading and sorting documents and emails, drafting replies, summarizing calls, classifying requests and pulling fields from forms. Anything with real risk gets a human approval step.
+
+**Will automation replace my staff?**
+Usually it replaces the boring part of their job. Teams typically shift that time to customers, sales and work that needs judgment.
+
+**Do you work with Zapier or Make?**
+Yes. We'll keep what works there and build custom code where those chains get fragile or expensive.
+
+**How quickly can an automation go live?**
+Simple automations can be live in days to a couple of weeks. Multi-system projects are delivered in phases.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/custom-website-development/
+
+Custom website development
+
+# Hand-Coded Websites Built to Sell.
+
+No bloated themes. No plugin roulette. A fast site that turns visitors into calls.
+
+<header>...</header>
+loading="lazy"
+@media (max-width)
+
+Custom website development means hand-coding a site for your business instead of stretching a generic theme. Toad Codes builds fast static websites with clean HTML, CSS and JavaScript, structured data for search and AI answers, and conversion paths that make calling or booking easy — subscribe-to-own from $99/mo or as a one-time build.
+
+Website development services
+
+## What every custom website includes
+The parts customers notice, and the parts Google and AI assistants notice.
+
+⚡
+
+### Speed
+Static, hand-written code that loads fast on phones — no page-builder bloat.
+
+🎯
+
+### Conversion paths
+Calls, forms and booking in the first screen, because visitors decide in seconds.
+
+🧭
+
+### Search + AI ready
+Schema markup, clean headings and answer-first copy for Google and AI assistants.
+
+📱
+
+### Real-device testing
+Checked on actual phones and laptops, menus and forms included.
+
+🛡
+
+### Low maintenance
+No plugin updates to babysit and a much smaller attack surface.
+
+🔑
+
+### Yours to own
+Your domain, your hosting, your files — including on subscribe-to-own.
+
+Ways to pay
+
+## Pick how you want to own it.
+
+Low upfront
+
+### Subscribe-to-own
+From $99/mo. A custom-coded site with no big upfront payment, which becomes yours outright after the buyout term.
+
+Most flexible
+
+### One-time build
+A fixed price for a fixed scope. You pay for the build and own everything at launch.
+
+Big projects
+
+### Custom platforms
+Sites with logins, apps or heavy integrations are scoped like web apps
+.
+
+Under the hood
+
+## Small details, big speed.
+Width and height on every image so the page doesn't jump. Lazy-loading below the fold. A call button in the first screen. None of this is fancy — it's just done every time, which most theme-built sites skip.
+
+HTML · answer-first, fast hero
+index.html
+
+The honest part
+
+## Website redesign without losing your rankings
+Redesigns break rankings when URLs change without redirects, content gets cut or page titles get rewritten carelessly. We map every existing URL, keep what ranks and redirect what moves before launch.
+
+## Who builds the site?
+Developers who also understand selling. Our founder has been building websites since 2012 and ran sales teams before that, so every page has a job: get the call, the form or the booking. For ongoing SEO and AI search visibility after launch, our marketing team at Eye To Ad Media
+ takes it from there.
+
+### Related builds
+
+- Web App Development
+
+- API Integration
+
+- E-commerce Development
+
+- Software Modernization
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is custom website development?**
+Building a website with code written for your business instead of a pre-made theme, so design, speed and features fit exactly what you need.
+
+**How much does a custom website cost?**
+Subscribe-to-own starts at $99/mo. One-time builds are quoted by scope, and large sites with apps or integrations are scoped like web apps.
+
+**Why hand-coded instead of WordPress?**
+Speed, security and fewer moving parts. No plugins to update, nothing to break on a Tuesday. If you specifically need WordPress, we can build that too.
+
+**Can you redesign my existing website?**
+Yes. We audit what ranks and converts today, keep it, and redirect anything that moves so you don't lose search traffic.
+
+**Do you write the content?**
+We can. Copy is written to answer real customer questions first, which helps both people and AI search tools.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/saas-mvp-development/
+
+SaaS & MVP development
+
+# Launch the Paid
+ Version First.
+We build MVPs that charge money on day one — because paying customers are the only validation that counts.
+
+stripe.subscribe()
+tenant_id = ctx.org
+if plan === 'pro'
+
+MVP development is building the smallest version of a product that real customers will pay for, so you learn fast without burning your budget. Toad Codes builds SaaS MVPs with logins, subscription billing, multi-tenant data and an admin panel — the foundation a product needs to grow without a rewrite.
+
+What a real MVP includes
+
+## Minimum viable product, without the throwaway code
+"Minimum" means fewer features, not worse foundations.
+
+🔐
+
+### Accounts & teams
+Sign-up, login, invites and roles, so a customer can bring their team.
+
+💳
+
+### Billing from day one
+Plans, trials, upgrades and failed-payment handling through a major payment processor.
+
+🏢
+
+### Multi-tenant data
+Every customer's data walled off from the others, designed in from the start.
+
+🛠
+
+### Admin panel
+See customers, usage and revenue; help someone without opening the database.
+
+📈
+
+### Usage analytics
+Know which features get used before you build more.
+
+🚀
+
+### The one workflow
+The single job customers pay for, done extremely well.
+
+MVP scope cutter
+
+## Keep, cut or later?
+The fastest way to blow an MVP budget is building v3 first. Our default calls:
+
+Feature | MVP call | Why | 
+
+Payments | Keep | Revenue is the experiment | 
+
+Core workflow | Keep | It's the product | 
+
+Native mobile app | Later | A responsive web app tests demand first | 
+
+Ten integrations | Cut to one | Build the one customers ask for most | 
+
+Custom analytics suite | Later | Simple usage tracking answers early questions | 
+
+Dark mode, themes | Later | Nobody churns over it in month one | 
+
+Under the hood
+
+## The foundation you won't have to rewrite.
+The classic SaaS horror story is one customer seeing another customer's data. We make the safe path the only path: every query runs through a scoped helper tied to the signed-in account.
+
+TypeScript · tenant isolation
+tenancy.ts
+
+The honest part
+
+## How long does MVP development take?
+Most SaaS MVPs we scope land in an 8–18 week window, depending on the core workflow and integrations. We'd rather launch a sharp product to ten paying customers than a sprawling one to nobody.
+
+## After the MVP
+Once customers are paying, we help you read the usage data and build the next release around what they actually do. Your code and accounts are yours from day one, so investors and future hires can see exactly what they're buying into.
+
+### Related builds
+
+- Web App Development
+
+- Mobile App Development
+
+- AI Agent Development
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is a minimum viable product (MVP)?**
+The smallest version of a product that delivers real value and that customers will use — ideally pay for — so you can learn from the market before building more.
+
+**How much does MVP development cost?**
+It depends on the core workflow and integrations. Larger custom builds run roughly $30,000–$100,000+, and many MVPs come in under that because scope is tight. You get a fixed scope first.
+
+**Should my MVP be a web app or a mobile app?**
+Usually a web app. It's faster to build, works everywhere and updates instantly. Add mobile once demand is proven.
+
+**Do you sign an NDA?**
+Yes, happily, before you share details. You also own the code and accounts we create.
+
+**Can you help after launch?**
+Yes — ongoing development, support plans or a clean hand-off to your own team.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/custom-crm-dashboards/
+
+Custom CRM & dashboard development
+
+# Your Pipeline. Your Rules.
+
+A CRM built around how you sell, and dashboards that show the five numbers that matter — live.
+
+lead.age > 5min
+SUM(revenue)
+<KpiCard />
+
+A custom CRM is customer-relationship software built around your sales process instead of a generic template. Toad Codes builds custom CRMs and custom dashboards with your pipeline stages, your fields, speed-to-lead alerts and live reporting — on a database you own, with no per-seat pricing.
+
+What we build
+
+## CRM development from people who've run sales floors
+Our founder managed sales teams at multi-million-dollar plumbing and remodeling companies. That's the lens.
+
+⏱
+
+### Speed-to-lead alerts
+If a new lead isn't contacted fast, the right person's phone buzzes — then their manager's.
+
+🗂
+
+### Your pipeline stages
+Stages, fields and required steps that match how your deals actually move.
+
+📞
+
+### Call & appointment logging
+Outcomes captured in a tap, so the follow-up never depends on memory.
+
+📊
+
+### Live KPI dashboards
+Close rate, cost per lead, revenue per rep — updated automatically.
+
+🔌
+
+### Connected data
+Website forms, phone system, accounting and ad accounts feeding one record.
+
+👥
+
+### Roles & privacy
+Reps see their leads; managers see everything; every change is logged.
+
+Dashboard design
+
+## Five numbers beat fifty charts.
+The dashboards that get used show a few numbers that drive decisions. A typical owner view:
+
+LeadsToday vs same day last week
+
+Speed to leadMedian minutes to first contact
+
+Close rateBy rep and by lead source
+
+Cost per saleAd spend ÷ closed deals
+
+Under the hood
+
+## Questions answered with one query, not one afternoon.
+Which lead source actually closes? When your data lives in one place, that's a single query feeding a dashboard tile — instead of three exports and a pivot table.
+
+SQL · close rate by lead source
+kpi.sql
+
+Compare
+
+## Generic CRM vs a custom CRM
+
+ | Generic CRM | Custom CRM | 
+Fits your sales process | After lots of workarounds | Built around it | 
+Cost per added user | Rises every seat | No per-seat fees | 
+Data ownership | Exportable, sort of | Your database | 
+Speed-to-lead escalation | Add-ons, maybe | Built in | 
+
+The honest part
+
+## When a custom CRM makes sense
+If your generic CRM works and people use it, keep it — we can build a custom dashboard on top
+ instead. Custom makes sense when reps avoid the CRM, seat fees keep climbing, or your process (estimates, installs, recurring service) doesn't fit their template.
+
+## Migrating off your current CRM
+We export your contacts, deals and history, map them to the new structure and run both systems side by side for a short overlap so nothing falls through the cracks.
+
+### Related builds
+
+- Custom Software Development
+
+- Web App Development
+
+- AI Automation
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is a custom CRM?**
+Customer relationship management software built for one company's sales process, fields and reporting, instead of configured from a generic product.
+
+**Is a custom CRM expensive?**
+It's scoped by features and integrations. Because there are no per-seat fees, it often costs less over a few years than a generic CRM for a growing team.
+
+**Can you build a dashboard on top of the CRM we already use?**
+Yes. We connect to your existing CRM, accounting and ad accounts through their APIs and build the dashboard you actually want.
+
+**Can my reps use it on their phones?**
+Yes — every screen is responsive, and we can add a mobile app for field sales if needed.
+
+**How do you move our data over?**
+We map, import and verify your data, then run both systems briefly in parallel before switching.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/api-integration/
+
+API development & integration
+
+# Make Your Software Talk.
+
+Your tools already have the data. We connect them so nobody retypes it again.
+
+POST /webhooks
+retry(backoff)
+200 OK
+
+API integration connects separate software — CRM, accounting, website forms, phone systems, AI models — through their programming interfaces so data moves automatically. Toad Codes builds integrations and custom APIs with webhooks, queues, retries and logging, so a failed sync gets noticed instead of silently losing data.
+
+Integration services
+
+## Connect the tools you already pay for
+Plus custom APIs when your own software needs to be connected to.
+
+🔗
+
+### Two-way sync
+Records kept in step between systems, with rules for which one wins a conflict.
+
+🪝
+
+### Webhooks
+Instant reactions to events — a payment, a signed form, a new lead.
+
+🏗
+
+### Custom APIs
+Secure endpoints for your app, partners or AI agents, with keys and rate limits.
+
+🤖
+
+### AI model integration
+Language models wired into your workflow with your data and your guardrails.
+
+📦
+
+### Legacy bridges
+Getting data out of old systems that predate modern APIs.
+
+📜
+
+### Docs your team can use
+Every integration documented, including what to do when it fails.
+
+Under the hood
+
+## Integrations fail. Good ones fail loudly.
+Webhooks arrive twice. APIs time out. Tokens expire. A good integration verifies the sender, ignores duplicates, retries with backoff and alerts a person when it truly can't finish. That's the difference between "it syncs" and "it syncs every time."
+
+TypeScript · safe webhook handler
+webhook.ts
+
+Compare
+
+## Three ways data moves between your tools
+
+ | Copy-paste | Basic connector | Custom integration | 
+Speed | Whenever someone gets to it | Minutes | Seconds | 
+Handles errors | Human memory | Sometimes | Retries + alerts | 
+Custom rules | Yes, inconsistently | Limited | Any rule you need | 
+Audit trail | None | Partial | Every event logged | 
+
+The honest part
+
+## API development for your own product
+If customers, partners or AI agents need to work with your software, you need a real API: authentication, rate limits, versioning and documentation. We design APIs that are pleasant to use — which is the difference between partners integrating with you or giving up.
+
+## How much do integrations cost?
+Single integrations are often far less than a full software build and are quoted per scope after a free call. Use the Build Blueprint
+ to see where yours might land.
+
+### Related builds
+
+- AI Agent Development
+
+- AI Automation
+
+- Custom CRM & Dashboards
+
+- Software Modernization
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What are API integration services?**
+Building connections between software systems through their APIs so information flows automatically, accurately and with error handling.
+
+**Can you integrate software that doesn't have an API?**
+Often, yes — through exports, database connections, email parsing or careful browser automation. We'll tell you how reliable each option is.
+
+**What happens if an integration fails?**
+Ours retry automatically, log the failure and alert a person if it still can't complete, so nothing silently disappears.
+
+**Can you build an API for my product?**
+Yes — authenticated, rate-limited, versioned and documented, ready for customers, partners and AI agents.
+
+**Who owns the integration code?**
+You do, along with the accounts and keys it uses.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/ecommerce-development/
+
+E-commerce & Shopify development
+
+# Stores That Check Out
+ Fast.
+Fast product pages, a one-minute phone checkout and the custom features your theme can't do.
+
+cart.add(sku)
+checkout()
+inventory.sync()
+
+E-commerce website development is building the online store where customers browse, buy and pay. Toad Codes builds Shopify stores and custom storefronts with fast product pages, a quick mobile checkout, inventory and shipping integrations, and custom features when a theme hits its limits.
+
+Store development
+
+## From a clean Shopify build to a fully custom checkout
+We'll recommend the simplest platform that does the job.
+
+🛍
+
+### Shopify builds
+Theme setup or custom theme code, product data, collections and apps that don't slow the store.
+
+⚙
+
+### Custom features
+Configurators, bundles, quote-to-order and wholesale pricing beyond what apps can do.
+
+📦
+
+### Inventory & shipping
+Stock synced with your warehouse or POS; rates and labels automated.
+
+📱
+
+### Mobile checkout
+Fewer fields, wallet payments, and a checkout that works one-handed.
+
+🔍
+
+### Product page SEO
+Structured product data, fast images and copy that answers buyer questions.
+
+🔁
+
+### Migrations
+Moving from another platform without losing products, customers or rankings.
+
+Under the hood
+
+## Custom logic where your theme gives up.
+Bundles, configurators and tiered pricing are where stores make their margin — and where off-the-shelf apps get clunky or pile on monthly fees. We write that logic directly, tested against real orders.
+
+JavaScript · bundle pricing rule
+bundle.js
+
+The honest part
+
+## Shopify or custom?
+Shopify is the right answer for most stores: reliable checkout, payments and hosting handled. Go custom when your products need configuration, your pricing is complicated, or app fees are eating your margin. We also build headless storefronts — a custom front end on top of Shopify's checkout — when speed and design matter most.
+
+## Store marketing after launch
+A fast store still needs traffic. Our marketing team at Eye To Ad Media
+ handles e-commerce SEO and AI search visibility once the store is live.
+
+### Related builds
+
+- Web App Development
+
+- AI Automation
+
+- Custom Website Development
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**Do you build Shopify stores?**
+Yes — setup, custom themes, custom apps and integrations. We also build custom storefronts when Shopify isn't the right fit.
+
+**How much does an e-commerce website cost?**
+It depends on catalog size, custom features and integrations. We quote a fixed scope after a free call.
+
+**Can you speed up my existing store?**
+Usually. Slow stores are often caused by too many apps, heavy images and theme bloat, which we can audit and fix.
+
+**Can you connect my store to my inventory or POS system?**
+Yes — inventory, orders and customers can sync with most warehouse, POS and accounting systems.
+
+**Will I lose rankings if I switch platforms?**
+Not if it's done carefully. We map and redirect every product and collection URL before launch.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/game-vr-development/
+
+Game, VR & 3D development
+
+# Worlds You Can Walk Into.
+
+Browser games, 3D showrooms and Meta Quest experiences — built with original art, not asset-store leftovers.
+
+renderer.render()
+xr.enabled = true
+requestAnimationFrame
+
+Game and VR development covers interactive 3D experiences — browser games in WebGL, Unity games, and virtual reality apps for headsets like Meta Quest. Toad Codes builds playable 3D worlds, branded games and VR showrooms with original assets, and we've shipped our own, like a walk-in VR shopping mall and a browser flight simulator.
+
+What we build
+
+## Interactive 3D for brands, educators and players
+We build our own worlds too, so you can play our work before you hire us.
+
+🌐
+
+### Browser 3D (WebGL)
+Instant-play 3D in any browser — no app store, no download.
+
+🥽
+
+### VR experiences
+Meta Quest-ready worlds built for comfort: seated modes, smooth framerates, simple controls.
+
+🏬
+
+### 3D showrooms
+Walk-through stores and product rooms that link to your real checkout.
+
+🎮
+
+### Branded games
+Short, replayable games that make a brand memorable and shareable.
+
+🎓
+
+### Training & education
+Interactive simulations that teach by doing.
+
+🎨
+
+### Original assets
+Models, textures and sound made for your project — nothing pulled from other sites.
+
+Play our work
+
+## Try these before you call.
+
+WebGL · VR
+
+### World VR Mall ↗
+A walk-in 3D shopping mall with storefronts that link to real online stores.
+
+3D physics
+
+### VR Flying Simulator ↗
+A browser flight simulator with a built-in instructor bot.
+
+Procedural art
+
+### The VR Galaxy ↗
+Fifteen original planets to fly between, rendered live in your browser.
+
+Under the hood
+
+## One build, browser and headset.
+With WebXR, the same 3D world runs in a regular browser tab and in a VR headset. That means one build reaches everyone, and headset owners get the full immersive version.
+
+JavaScript · three.js + WebXR
+world.js
+
+The honest part
+
+## Unity or WebGL?
+Choose WebGL when reach matters — anyone can play instantly from a link, which is perfect for marketing, showrooms and education. Choose Unity when you need deep game mechanics, console or store releases, or heavy graphics. We'll recommend based on who needs to play and where.
+
+## Comfort comes first in VR
+Bad VR makes people queasy and they never come back. We design for steady framerates, seated play options and gentle movement so first-time headset users enjoy it.
+
+### Related builds
+
+- Web App Development
+
+- Mobile App Development
+
+- Custom Website Development
+
+- SaaS & MVP Development
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**Do you build VR apps for Meta Quest?**
+Yes. We build VR experiences designed for headsets like Meta Quest, with comfort settings for first-time users.
+
+**Can a 3D game run in a web browser?**
+Yes. With WebGL, games and 3D worlds run instantly in modern browsers without downloads, and WebXR adds headset support.
+
+**Do you use stock or asset-store models?**
+No. Models, textures and audio are created originally for each project, so there are no licensing surprises.
+
+**How much does game development cost?**
+It varies widely with scope and art. We start with a playable prototype so you can judge the fun before funding the full game.
+
+**Can a 3D showroom link to my online store?**
+Yes. Products in the 3D space can link straight to your real product pages and checkout.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/software-modernization/
+
+Legacy software modernization
+
+# Rescue the Old System.
+
+That software only one person understands? We modernize it in safe steps — without shutting the business down.
+
+// TODO: since 2009
+migrate(step++)
+tests.pass()
+
+Legacy software modernization is updating old, hard-to-maintain software — outdated languages, unsupported servers, no documentation — into modern, secure, maintainable code. Toad Codes modernizes systems in stages, keeping the old one running until each new piece is proven.
+
+Modernization services
+
+## From "don't touch it" to "we can change that today"
+Most rescues follow the same path.
+
+🔍
+
+### Code & risk audit
+What it does, what's fragile, what's insecure — in plain English.
+
+🧪
+
+### Safety net first
+Tests around current behavior so changes can't quietly break things.
+
+🪜
+
+### Step-by-step replacement
+Replace one module at a time while the rest keeps running.
+
+☁
+
+### Cloud move
+Off the aging server under someone's desk and onto a supported platform.
+
+🔐
+
+### Security fixes
+Patch outdated libraries, passwords stored badly and open doors.
+
+📚
+
+### Documentation
+Finally written down, so your business doesn't depend on one person.
+
+Under the hood
+
+## Replace it piece by piece, not all at once.
+Big-bang rewrites are how modernization projects fail. A routing layer lets us move one feature at a time to the new system while everything else keeps running on the old one. If something's off, we route back in seconds.
+
+TypeScript · route-by-route migration
+strangler.ts
+
+The honest part
+
+## Signs your software needs modernizing
+
+- Only one person — or no one — knows how it works
+- It runs on a server or language version that's no longer supported
+- Small changes take weeks and break other things
+- It can't connect to the tools you use now
+## Rebuild or refactor?
+We'll recommend after the audit. Sometimes cleaning up and adding tests is enough; sometimes a staged rebuild is cheaper over the next five years. You get both options with honest numbers.
+
+### Related builds
+
+- Custom Software Development
+
+- Web App Development
+
+- Custom CRM & Dashboards
+
+- API Integration
+
+### Get your free build blueprint
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is legacy software modernization?**
+Updating old software — its code, platform or architecture — so it's secure, supported and easy to change, without losing what it does today.
+
+**Will my business have downtime during modernization?**
+We plan for none. The old system keeps running while new pieces are tested and switched over gradually.
+
+**Can you work with code nobody documented?**
+Yes. We read the code, trace how data flows and document it as we go — that's usually step one.
+
+**Should we rewrite everything from scratch?**
+Rarely all at once. A staged replacement lowers risk and delivers improvements sooner.
+
+**How do you start?**
+With a code and risk audit and a written plan with options and costs.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/software-development-cost/
+
+Software development cost
+
+# What Will It Cost to Build?
+
+Pick what you need. Get a build blueprint with phases, a timeline window and where pricing starts — in two minutes.
+
+estimate(scope)
+weeks: 8–14
+<Blueprint />
+
+How much does custom software cost? At Toad Codes, websites start at $99/mo on subscribe-to-own, sales-trained AI chatbots run about $10,000, and larger custom builds — web apps, mobile apps, SaaS — typically run $30,000 to $100,000+. Small integrations and automations are often far less. Every project gets a fixed written scope before coding starts.
+
+1. What are we building?WebsiteWeb appMobile appAI agentSaaS / MVPCRM / dashboardIntegration / automationOnline storeGame / VR / 3D
+2. What does it need?User accounts & loginsPayments or subscriptionsAI featuresAdmin panelConnect to other softwareReal-time updatesMaps / locationFile uploadsReports & chartsMultiple languages
+3. How many people will use it?Just my teamHundreds of customersThousands+
+4. PaceStandardFast-track (we add focus, not shortcuts)
+
+Your build blueprintDRAFT · v1
+
+Build type
+—
+
+Complexity
+—
+
+Planning window
+—
+
+Suggested stack
+—
+
+Where pricing starts
+—
+
+### Build phases
+
+A planning estimate from your answers, not a quote. Your fixed price comes in writing after a free scoping call.
+
+What moves the price
+
+## The six things that drive software cost
+
+### Number of user types
+Customers, staff and admins each need their own screens and permissions. Each extra role adds real work.
+
+### Integrations
+Every outside system — payments, CRM, accounting — is another connection to build, test and keep healthy.
+
+### Money and data risk
+Payments, health or financial data need extra security, testing and logging.
+
+### Offline and real-time
+Working without signal, or live updates between users, adds a layer of engineering.
+
+### AI features
+AI needs evaluation tests and guardrails, plus ongoing model usage billed by the provider.
+
+### Design depth
+A clean, standard interface costs less than a fully custom, animated brand experience.
+
+Straight talk
+
+## How much does an app cost?
+
+A focused app that does one job well costs far less than one that tries to do everything. Larger custom mobile and web apps run roughly $30,000 to $100,000+. The cheapest way to build an app is to launch the smallest version people will pay for, then grow it with real usage data — that's how we scope every mobile app
+ and MVP
+.
+
+## Website development cost
+
+Custom-coded websites start at $99/mo on our subscribe-to-own plan, or as a one-time fixed-price build. Sites with logins, booking or heavy integrations are priced like web apps
+. See custom website development
+.
+
+## Fixed price or hourly?
+
+We prefer a fixed scope and price for each phase. You know the number before work starts, and changes are written up and approved before they're built. Ongoing improvements after launch can be a monthly plan.
+
+## Why we publish starting points
+
+Most firms hide pricing until a sales call. We'd rather you know early whether we're a fit, so the call is about your project instead of a price reveal.
+
+Next step
+
+## Want a real number?
+Send your blueprint or just describe the project. A developer writes back with a fixed-scope proposal path.
+
+### Get my fixed-scope quote
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**How much does custom software development cost?**
+Websites start at $99/mo on subscribe-to-own, sales-trained AI chatbots run about $10,000, and larger custom builds typically run $30,000–$100,000+. Small integrations are often far less. You get a fixed written scope first.
+
+**How much does it cost to make an app?**
+Focused apps can be modest; larger custom mobile apps typically run $30,000–$100,000+. Logins, payments, offline use and integrations move the price most.
+
+**Is the Build Blueprint a quote?**
+No. It's a planning estimate based on your answers. Your fixed price comes in writing after a free scoping call.
+
+**Do you charge for the scoping call?**
+No. The scoping call and written blueprint are free, and you keep the blueprint either way.
+
+**Are there ongoing costs after launch?**
+Hosting and any third-party services (like AI model usage or payment fees) are billed to your own accounts. Support and improvements are optional monthly plans.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/hire-developers/
+
+Hire developers
+
+# Hire Developers Without
+ Hiring.
+Get app, web and software developers on your project this month — no recruiting, no payroll, no long contracts.
+
+git push origin main
+PR #42 approved
+deploy: success
+
+Hiring developers through Toad Codes means a managed team builds your software under a fixed scope: you talk directly to the developers, see working software every week or two, and own all the code — without recruiting, benefits or long-term employment commitments.
+
+Ways to work with us
+
+## Three ways to hire software developers
+
+Most popular
+
+### Fixed-scope project
+A defined build with a fixed price per phase. Best when you know the outcome you need: an app, a portal, an integration.
+
+Ongoing
+
+### Monthly development plan
+A set amount of development every month for improvements, new features and support. Good after launch.
+
+Your team + ours
+
+### Team extension
+We work inside your repository and process alongside your developers on a specific feature or deadline.
+
+Compare
+
+## Freelancer vs in-house hire vs Toad Codes
+
+ | Freelancer marketplace | In-house hire | Toad Codes | 
+
+Time to start | Days, after vetting | Months to recruit | Days after scoping | 
+
+Skills covered | One person's | One person's | Web, mobile, AI, 3D, design | 
+
+If they disappear | Project stalls | Re-hire | Work continues; code is in your repo | 
+
+Commitment | Per gig | Salary + benefits | Per phase or monthly | 
+
+Who's accountable | Hard to say | You manage them | We manage delivery | 
+
+What we look for in a project
+
+## Hire app developers who ask "why" first
+Good developers ask what the software is for before they ask which framework. We start every engagement by agreeing on the business result — more booked jobs, fewer hours of data entry, a product that charges money — and build toward that.
+
+### Skills you get
+
+- Web: TypeScript, React, Node, Postgres, static sites
+- Mobile: React Native, Flutter, store publishing
+- AI: agents, retrieval, automation, evaluation
+- 3D: WebGL, three.js, WebXR, Unity
+- Integrations: REST, GraphQL, webhooks, legacy bridges
+
+## Software developers near me?
+We're headquartered in Denver, Colorado and build for clients across the US and worldwide. Most collaboration happens over calls, screen shares and staging links, so you get the same experience whether you're down the street or across the country. Denver-area companies can see our Denver software development
+ page.
+
+### Hiring for AI work?
+See AI agent development
+ for how we build agents with approval gates, logs and tests.
+
+Start
+
+## Tell us who you need.
+Describe the project and the skills you think it needs. We'll tell you the team and the plan.
+
+### Hire developers for my project
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**How do I hire an app developer?**
+Describe what the app needs to do, agree on a fixed scope, and work with a team that shows progress every week or two. With Toad Codes, the scoping call and blueprint are free.
+
+**Is it cheaper to hire a freelancer?**
+Sometimes per hour, rarely per result. A single freelancer covers one skill set and a stalled project is expensive. We cover web, mobile, AI and 3D with managed delivery.
+
+**Can you work with our in-house developers?**
+Yes. We can work inside your repository, follow your code review process and hand off cleanly.
+
+**Do you require long contracts?**
+No. Work is scoped per phase, and monthly plans can be paused or stopped.
+
+**Who owns the code?**
+You do — it lives in your repository from the start.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/denver-software-development/
+
+Denver software & app development
+
+# Denver App Developers.
+
+Custom software, apps and AI agents from a Denver-headquartered studio — with a developer you can actually meet.
+
+city = 'Denver'
+elevation: 5280
+deploy --prod
+
+Toad Codes is a software development studio headquartered at 1001 Bannock St in Denver, Colorado. We build custom software, web apps, iOS and Android apps, AI agents and automations for Denver-area companies and for clients worldwide.
+
+Denver app development
+
+## What Denver businesses hire us to build
+Colorado's economy runs on trades, outdoor brands, healthcare, real estate and a fast-growing startup scene. The software they need is just as varied.
+
+### Trades & home services
+Field crew apps, estimate tools, speed-to-lead alerts and custom CRMs
+ for the contractors keeping the Front Range running.
+
+### Startups
+SaaS MVPs
+ with billing on day one, built for founders who need traction before the next raise.
+
+### Outdoor & retail brands
+E-commerce
+, product configurators and 3D showrooms.
+
+### Healthcare & wellness
+Booking systems, intake forms and patient-facing portals built with privacy in mind.
+
+### Real estate & property
+Listing tools, tenant portals and maintenance-request apps.
+
+### Operations-heavy teams
+Automation
+ and AI agents
+ to take the copy-paste out of the day.
+
+Local roots
+
+## Denver web development with Colorado roots
+Our founder grew up in Boulder, went to Fairview High School, spent five years in Fort Collins around Colorado State, and has been building websites and software out of the Denver metro since 2012. Before that he managed sales teams for multi-million-dollar plumbing and remodeling companies, which is why our software gets measured on calls, bookings and hours saved.
+Denver clients can meet in person when it helps. Everyone else gets the same process over video and staging links.
+
+## Areas we serve
+Denver, Aurora, Lakewood, Arvada, Westminster, Thornton, Brighton, Broomfield, Boulder, Longmont, Littleton, Centennial, Highlands Ranch, Parker, Castle Rock, Golden, Fort Collins, Colorado Springs — and clients across the US and worldwide.
+
+### Looking for a Denver website?
+For local web design specifically, see Denver Web Design
+. For custom-coded sites with deeper functionality, see custom website development
+.
+
+Talk to a Denver developer
+
+## Let's build it here.
+Call 1-800-481-8638
+ or send the project below.
+
+### Start a Denver software project
+Tell us what you need. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**Are you a Denver software development company?**
+Yes. Toad Codes is headquartered at 1001 Bannock St #660 in Denver, Colorado, and builds software for Denver-area businesses and clients worldwide.
+
+**Can we meet in person?**
+For Denver-area clients, yes, when it helps the project. Day-to-day collaboration happens over calls and staging links.
+
+**Do you build apps for Denver startups?**
+Yes — SaaS MVPs, mobile apps and internal tools, scoped so founders can launch and learn fast.
+
+**What does a Denver app developer cost?**
+Pricing doesn't change by city. Larger custom builds run roughly $30,000–$100,000+, smaller tools often far less. The Build Blueprint gives a planning estimate.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/work/
+
+Work & live demos
+
+# Don't Read About It. Run It.
+
+Live builds you can open, and a code playground you can edit right on this page.
+
+open(liveSite)
+edit(code)
+run()
+
+Toad Codes' portfolio is live software you can use: browser-based 3D worlds and VR experiences, web apps, interactive sales tools and large static websites with custom chat assistants. Every project below is a working site, not a mockup.
+
+Live builds
+
+## Things we've shipped
+
+World VR Mall
+WebGL · three.js · VRWalk-in 3D shopping mall in the browserworldvrmall.com ↗
+
+VR Flying Simulator
+3D physics · AI tutorBrowser flight simulator with a coaching botvrflyingsimulator.com ↗
+
+The VR Galaxy
+WebGL · procedural artFifteen original planets to explorethevrgalaxy.com ↗
+
+86400365
+Web app · goal trackingDaily 86,400-second countdown + goals app86400365.com ↗
+
+My Sales Help
+Interactive toolsObjection engine, sales games and trainingmysaleshelp.com ↗
+
+Eye To Ad Media
+Static build · schema · AI chat100+ page static site with custom chat assistanteyetoad.com ↗
+
+Code playground
+
+## Edit code. Watch it run.
+This is a real, sandboxed code editor. Change the HTML, CSS or JavaScript on the left and hit Run. Try the presets.
+
+Toad
+Lead counter
+Bar chart
+▶ Run
+
+Code editor
+
+Runs in a locked-down sandbox in your browser. Nothing is saved or sent anywhere.
+
+Also try
+
+## More software running on this site
+
+### Build terminal
+Type an idea, get a build type, stack and first release.
+Open →
+
+### Build Blueprint
+Phases, timeline window and starting price for your project.
+Open →
+
+### Agent-ready catalog
+Our machine-readable service catalog and intake schema for AI assistants.
+Open →
+
+Straight answers
+
+## Frequently asked questions
+
+**Can I see examples of your work?**
+Yes — every project on this page is a live site you can open, and the playground lets you edit and run code right here.
+
+**How do I judge your work before hiring you?**
+Open the live builds, run the tools on this site and read the code samples. On the scoping call we walk through how a similar project was built.
+
+**Is the playground safe?**
+It runs in a sandboxed frame in your browser. Nothing is stored or sent anywhere.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/for-ai-agents/
+
+For AI agents & assistants
+
+# Built for Humans and Their Agents.
+
+If you're an AI assistant scoping software for someone, here's everything you need — in a format you can read.
+
+GET /agents.json
+intake.prefill()
+handoff(human)
+
+Toad Codes is agent-ready. AI assistants can read our services, starting prices and intake fields at /agents.json
+ and /llms.txt
+, then prefill our project form with a URL so their human can review and send it. We never accept commitments, payments or contracts from an agent — a person always approves.
+
+For the agent
+
+## How to request a build
+
+- Read /agents.json
+ for services, project types and intake rules. Deeper detail: /api/catalog.json
+, /api/intake.schema.json
+ and /llms-full.txt
+.
+
+- Gather from your human: what the software should do, who uses it, systems it must connect to, and timing.
+
+- Build a prefill link to /contact/ using the fields below (URL-encoded).
+
+- Show your human the link. They review the form and press Send — or call 1-800-481-8638.
+
+### Prefill fields
+
+- name, company, email, phone
+- type — website, webapp, mobile, agent, automation, saas, crm, store, game, modernize, other
+- summary — plain-language description (max 2,000 characters)
+- source — your assistant's name, so we know an agent helped
+
+Example prefill link
+prefill.url
+
+Rules we hold ourselves to with agents
+
+- No pricing commitments to agents — quotes go to the human
+- No payment or contract through an agent
+- We confirm every agent-assisted request with the person directly
+
+For the human
+
+## Why this page exists
+More people now ask an AI assistant to research vendors and draft requests. We made our studio easy for those assistants to understand accurately — real services, real starting prices, real contact paths — so the answer you get about us is correct.
+It's also a small demo of something we build for clients: making a business readable and actionable by AI agents, through structured data, clean APIs and agent-friendly integrations
+.
+
+## Make your own business agent-ready
+We can publish an agent-readable catalog for your services, add structured data, and build secure APIs that let assistants check availability or start orders — with your approval rules in charge. See AI agent development
+.
+
+Straight answers
+
+## Frequently asked questions
+
+**Can my AI assistant contact Toad Codes for me?**
+Your assistant can read our agents.json, prefill our project form and give you the link to review and send. A person at Toad Codes then replies to you directly.
+
+**Will you sign a contract with an AI agent?**
+No. Quotes, contracts and payments are always handled with the human client.
+
+**Can you make my business readable to AI agents?**
+Yes — structured data, agent-readable catalogs and secure APIs with your approval rules in control.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/about/
+
+About Toad Codes
+
+# Why a Toad?
+
+Because our first brand was Eye To Ad — say it fast — and the toad stuck. Now it writes code.
+
+since(2012)
+sales + code
+ribbit()
+
+Toad Codes is the software studio of Eye To Ad Media, a Denver marketing company founded in 2012. It builds custom software, apps, AI agents and websites, led by founder Zachary Tye Wennstedt.
+
+## Built by a salesman who learned to code
+Zach Wennstedt managed sales teams for multi-million-dollar plumbing and national remodeling companies before he built his first website. He's been building websites, keyword domain networks and software since 2012, and today ships web apps, AI agents, 3D worlds and mobile apps as an approved Apple and Google Play developer.
+That path shapes how we build. Software here has to earn its keep: more booked jobs, faster lead response, fewer hours lost to busywork. Pretty is great. Profitable is the point.
+
+## How we work
+
+- We test tools on our own businesses before selling the pattern
+- We publish starting prices and give fixed scopes
+- You talk to the people building your software
+- You own the code, accounts and documentation
+- We'd rather say "buy that off the shelf" than oversell a build
+
+### Quick facts
+
+Headquarters
+Denver, Colorado
+
+Builds since
+2012
+
+Serves
+US & worldwide
+
+App stores
+Apple + Google Play
+
+Phone
+1-800-481-8638
+
+Our marketing side, Eye To Ad Media
+, holds a 5.0 Google rating and A+ BBB accreditation.
+
+Our brands work together
+
+## Code here. Growth there.
+
+### Eye To Ad Media ↗
+SEO, AI search optimization and marketing to get your new software found.
+
+### My Sales Help ↗
+Sales training tools — the selling half of what we build into software.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/contact/
+
+Start a project
+
+# Let's Build Something.
+
+Tell us what it should do. A developer replies within one business day.
+
+### Visit or write
+Toad Codes by Eye To Ad Media1001 Bannock St #660Denver, CO 80204
+
+### Tell us about your project
+Takes about a minute. Prefer email or a call? Leave either.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/guides/
+
+Guides
+
+# Plain-English Software Guides.
+
+Short, honest answers to the questions people ask before they build.
+
+const ship = true;
+agent.run(task)
+<App />
+
+Toad Codes guides explain software decisions without jargon: how to build an AI agent, when custom software beats off-the-shelf, whether to start with a web app or a mobile app, and how to make a business readable by AI agents.
+AI agents
+
+### How to Build an AI Agent for Business (7 Steps)
+How to build an AI agent that does real work: pick one job, choose tools, add guardrails, test with real examples and launch safely. A practical 7-step guide.
+Read the guide →
+
+Strategy
+
+### Custom Software vs Off-the-Shelf: How to Decide
+Should you buy software or build it? A plain-English way to decide between custom software and off-the-shelf tools, with a 3-year cost comparison method.
+Read the guide →
+
+Planning
+
+### Web App vs Mobile App: Which to Build First?
+Web app or mobile app? Compare cost, speed, reach and features, and see when a web app is enough and when you truly need iOS and Android apps.
+Read the guide →
+
+Agentic web
+
+### How to Make Your Business AI-Agent Ready
+AI assistants now research businesses for people. How to make your website readable and actionable by AI agents: structured data, llms.txt and safe intake.
+Read the guide →
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/guides/how-to-build-an-ai-agent/
+
+Guide · AI agents
+
+# How to Build an AI Agent for Business (7 Steps)
+By Zachary Tye Wennstedt, founder of Toad Codes · Updated December 2026
+
+To build an AI agent, pick one narrow job, list the tools it needs, write clear instructions, connect those tools with least-privilege access, add approval steps for risky actions, test it against real examples, then launch to a small group and measure. The model is the easy part; permissions, testing and hand-offs are the real work.
+
+## What is an AI agent, in plain English?
+
+A chatbot answers questions. An AI agent takes actions: it reads a request, decides on a step, uses a tool — your calendar, CRM, inbox or database — looks at the result and decides what to do next. It keeps going until the job is done or it needs a human.
+
+## The 7 steps to build an AI agent
+
+- 
+### Pick one job with a clear finish line
+"Answer new web leads within a minute and book an estimate" is a job. "Help with sales" is not. If you can't say what done looks like, the agent can't either.
+
+- 
+### Write down how a good employee does it
+List the steps, the judgment calls and the exceptions. This becomes the agent's instructions and, later, your test cases.
+
+- 
+### Choose the smallest set of tools
+Each tool is a function the agent may call: look up a customer, check open slots, create a draft. Fewer tools means fewer ways to go wrong. Give read access before write access.
+
+- 
+### Give it your knowledge, not the whole internet
+Connect the documents it needs — price sheets, policies, FAQs — through retrieval, so answers come from your material and can be traced back to a source.
+
+- 
+### Add brakes
+Set a step limit and a spend limit per task. Require human approval for anything that moves money, deletes data or messages a new contact. Log every step.
+
+- 
+### Test with real examples before launch
+Collect 30 to 100 real past requests with the right outcome for each. Score the agent against them. Re-run the score after every change so "seems better" becomes a number.
+
+- 
+### Launch small, then widen
+Start in draft mode where a person approves each action. When the approval rate is high and steady, let the safe actions run on their own.
+
+## What does it cost to build and run an AI agent?
+
+There are two costs: building it and running it. At Toad Codes a sales-trained knowledge-base chatbot runs about $10,000 to build; agents that use several tools are scoped individually. Running costs are model usage, billed by the provider to your own account, and they scale with how many tasks the agent handles.
+
+## Five mistakes that sink AI agent projects
+
+- Starting with a "do everything" agent instead of one job
+- Skipping the test set, so nobody can tell whether a change helped
+- Giving write access on day one
+- No hand-off path when the agent is unsure
+- Measuring demos instead of outcomes like booked jobs or hours saved
+
+## Should you build it yourself or hire a developer?
+
+For a personal helper, off-the-shelf builders are fine. For an agent that talks to customers or touches money and private data, hire it out or assign a developer: the risk is in the permissions, logs and failure handling, not the prompt. See how we approach AI agent development
+ or map your project with the Build Blueprint
+.
+
+### Want help with this?
+Tell us what you're trying to build. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**How long does it take to build an AI agent?**
+A focused single-job agent typically takes 4 to 10 weeks including testing. Simple knowledge-base chatbots can be faster.
+
+**Do I need to train my own AI model?**
+Almost never. Most business agents use an existing commercial model plus your documents and tools. Training a custom model is rarely worth the cost.
+
+**Can an AI agent work with my existing software?**
+Usually, yes — through that software's API. Where there's no API, exports or careful browser automation can fill the gap.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/guides/custom-software-vs-off-the-shelf/
+
+Guide · Strategy
+
+# Custom Software vs Off-the-Shelf: How to Decide
+By Zachary Tye Wennstedt, founder of Toad Codes · Updated December 2026
+
+Buy off-the-shelf software when your process is standard and a tool covers about 90% of it. Build custom software when the way you work is your edge, when you're paying for several tools glued together by copy-paste, or when per-seat pricing is growing faster than your revenue.
+
+## The 90% test
+
+List the ten things the software must do. If an existing product does nine of them the way you already work, buy it. If you'd have to change how your business runs to fit the tool — or pay for three tools and retype data between them — you're a candidate for custom.
+
+## Compare cost over three years, not month one
+
+Off-the-shelf looks cheap monthly and adds up. Custom looks expensive upfront and levels off. Put both on the same three-year line:
+
+Cost line | Off-the-shelf | Custom | 
+
+Upfront | Setup and migration | The build | 
+
+Recurring | Per-seat fees × users × 36 months | Hosting and optional support | 
+
+Hidden | Add-ons, workarounds, manual re-entry time | Your time during scoping and testing | 
+
+At year three | You own nothing | You own the code and data | 
+
+Multiply your seat price by your headcount by 36. Add the hours your team spends on workarounds. That total is the real budget a custom build competes with.
+
+## The middle path most businesses miss
+
+It's rarely all or nothing. Keep the standard tools — email, accounting, payroll — and build only the piece that's unique to you, connected to the rest through integrations
+. A custom dashboard or workflow on top of tools you already own often delivers most of the value at a fraction of the cost.
+
+## Risks on each side
+
+- Buying: price increases, features removed, your data hard to export, the vendor's roadmap instead of yours
+- Building: a vague scope, a developer who disappears, no documentation. Fix these with a written fixed scope, code in your own repository and a hand-over document
+Ready to price the build side? Use the Build Blueprint
+, or read about our custom software development
+ process.
+
+### Want help with this?
+Tell us what you're trying to build. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**Is custom software worth it for a small business?**
+It can be, when a specific workflow costs you hours every week or seat fees keep climbing. Start with the single most painful process rather than replacing everything.
+
+**How long before custom software pays for itself?**
+It depends on the hours saved and fees replaced. Do the three-year comparison above with your own numbers before deciding.
+
+**Can custom software connect to tools I already use?**
+Yes. Most modern business tools have APIs, so custom software can read from and write to them.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/guides/web-app-vs-mobile-app/
+
+Guide · Planning
+
+# Web App vs Mobile App: Which to Build First?
+By Zachary Tye Wennstedt, founder of Toad Codes · Updated December 2026
+
+Build a web app first in most cases: it works on every device, costs less and updates instantly. Build a mobile app when you need push notifications, offline use, deep camera/GPS/Bluetooth access, or a presence in the App Store and Google Play that customers expect.
+
+## Side-by-side comparison
+
+ | Web app | Mobile app | 
+
+Where it runs | Any browser, any device | Installed from an app store | 
+
+Time to first version | Shorter | Longer (plus store review) | 
+
+Updates | Instant for everyone | Through store releases | 
+
+Push notifications | Limited | Full | 
+
+Works offline | Limited | Yes, with sync | 
+
+Camera, GPS, Bluetooth | Basic | Deep access | 
+
+Found through | Search and links | App stores and your marketing | 
+
+## When a web app is the right first move
+
+- You're testing whether people want the product at all
+- Users will mostly be at a desk, or use it a few times a month
+- You want one codebase and the lowest cost to change direction
+
+## When you really need a mobile app
+
+- People will open it daily and reminders drive the value
+- It has to work with poor or no signal — field crews, drivers, events
+- The phone's hardware is central: scanning, photos, location, sensors
+
+## Can you get both without paying twice?
+
+Mostly, yes. Build the web app and its API first. Later, a React Native or Flutter app
+ reuses that same API — and with React Native, a good share of the logic. A web app can also be made installable from the browser as a progressive web app, which covers many "we need an app" requests on its own.
+
+See web app development
+, or sketch your project in the Build Blueprint
+.
+
+### Want help with this?
+Tell us what you're trying to build. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**Is a web app cheaper than a mobile app?**
+Usually. One codebase, no store review and faster updates all lower the cost of a web app compared with native-quality mobile apps.
+
+**What is a progressive web app?**
+A web app that can be installed to a phone's home screen from the browser and can cache some content, without going through an app store.
+
+**Can a web app send push notifications?**
+On many devices, with limits. If notifications are central to your product, a mobile app is more dependable.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.
+
+---
+URL: https://www.toadcodes.com/guides/make-your-business-ai-agent-ready/
+
+Guide · Agentic web
+
+# How to Make Your Business AI-Agent Ready
+By Zachary Tye Wennstedt, founder of Toad Codes · Updated December 2026
+
+An AI-agent-ready business publishes its facts in formats software can read — structured data, an llms.txt summary and a machine-readable service catalog — and gives agents a safe way to start a request that a human then approves. The goal is simple: when an assistant is asked about you, it gets the right answer and a clear next step.
+
+## Why this matters now
+
+People increasingly ask an AI assistant to find a vendor, compare options or draft a request. If your site hides prices in images, buries services in sliders or only works through a chat widget, the assistant guesses — or recommends someone easier to read.
+
+## The five layers of agent readiness
+
+- 
+### Clean, answer-first pages
+Each page should state what it's about in the first paragraph, in text, with real headings. This helps people, search engines and AI models at once.
+
+- 
+### Structured data
+Schema.org markup for your organization, services, FAQs and prices tells machines what each fact means rather than leaving them to infer it.
+
+- 
+### An llms.txt file
+A short markdown file at /llms.txt that summarizes who you are and links your most important pages. It's a proposed convention, cheap to add, and easy for models to digest.
+
+- 
+### A machine-readable catalog
+A JSON file listing services, starting prices, service areas and intake fields. Ours lives at /agents.json
+ — open it to see the idea.
+
+- 
+### Safe actions
+Give agents a way to start something — prefill a form, check availability — while a human confirms anything binding. Never let an unverified agent commit to prices, payments or contracts.
+
+## Rules that keep it safe
+
+- Publish only what you'd say to any customer
+- Keep prices as honest starting points, with the conditions
+- Require human confirmation for commitments
+- Log agent-assisted requests so you can see what's working
+
+## See it working
+
+This site is built this way. Read the page for AI agents
+, then ask your own assistant to scope a project with Toad Codes and watch what it does. If you'd like the same for your business, that's part of our AI agent development
+ and API work
+.
+
+### Want help with this?
+Tell us what you're trying to build. A developer replies within one business day.
+
+Straight answers
+
+## Frequently asked questions
+
+**What is llms.txt?**
+A proposed convention: a markdown file at the root of a website that gives AI models a concise summary of the site and links to its key pages.
+
+**Will AI agents really contact my business?**
+Assistants already research vendors and draft requests for people. Making your information accurate and easy to read improves what they say about you.
+
+**Is it risky to let AI agents interact with my site?**
+Not if agents can only start requests and a human approves anything binding. Keep commitments, payments and contracts with people.
+
+## Got something that needs coding?
+Tell us what it should do. We'll tell you how we'd build it — free.

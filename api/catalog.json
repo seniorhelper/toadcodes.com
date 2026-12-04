@@ -1,0 +1,388 @@
+{
+  "provider": "Toad Codes",
+  "updated": "2026-12-03",
+  "currency": "USD",
+  "service_area": "Worldwide (headquartered in Denver, Colorado, US)",
+  "services": [
+    {
+      "id": "custom-software-development",
+      "name": "Custom Software Development",
+      "url": "https://www.toadcodes.com/custom-software-development/",
+      "summary": "Custom software development means designing and coding software for one business's exact workflow instead of renting a generic tool. Toad Codes scopes the job on a free call, writes a fixed-scope blueprint, builds in short sprints with weekly demos, and hands over the code, accounts and documentation when it's paid for.",
+      "typical_planning_window": "6-16 weeks",
+      "intake_type": "other",
+      "faq": [
+        {
+          "q": "What is custom software development?",
+          "a": "Designing and coding software for one organization's specific needs, instead of licensing a general product. You get exactly the features you need and you own the result."
+        },
+        {
+          "q": "How long does custom software take to build?",
+          "a": "Small tools take a few weeks. Typical business applications take two to four months. Bigger platforms are delivered in releases so you're using the first part while the rest is built."
+        },
+        {
+          "q": "Do you build custom software for small businesses?",
+          "a": "Yes — it's most of what we do. We size the build to the problem, and we'll tell you when an existing tool is the smarter buy."
+        },
+        {
+          "q": "Who maintains the software after launch?",
+          "a": "You choose. We offer optional support plans, or we hand everything to your team with documentation. The code is yours either way."
+        },
+        {
+          "q": "Can you take over software another developer started?",
+          "a": "Yes. We start with a code review and an honest report on what to keep, fix or rebuild before quoting anything."
+        }
+      ]
+    },
+    {
+      "id": "web-app-development",
+      "name": "Web App Development",
+      "url": "https://www.toadcodes.com/web-app-development/",
+      "summary": "Web app development is building software that runs in a browser — like a client portal, booking system or internal dashboard — so it works on any computer or phone without installs. Toad Codes builds custom web applications in TypeScript with secure logins, role permissions and a database you own.",
+      "typical_planning_window": "8-16 weeks",
+      "intake_type": "webapp",
+      "faq": [
+        {
+          "q": "What is a web app?",
+          "a": "Software that runs in a web browser and does work — logins, data, actions — rather than just showing information like a website does."
+        },
+        {
+          "q": "How much does web app development cost?",
+          "a": "It depends on screens, user types and integrations. Simple internal tools can be modest; larger custom builds run roughly $30,000–$100,000+. The Build Blueprint gives a planning range."
+        },
+        {
+          "q": "Will my web app work on phones?",
+          "a": "Yes. Everything we build is responsive and tested on real phones. It can also be installable from the browser as a progressive web app."
+        },
+        {
+          "q": "Where is the web app hosted?",
+          "a": "On your own cloud account, so you control it. We set it up, document it and can manage it for you if you prefer."
+        },
+        {
+          "q": "Is a web application secure?",
+          "a": "Security is designed in: hashed passwords, role permissions, audit logs, encrypted connections, and dependency updates. We review the risky paths before launch."
+        }
+      ]
+    },
+    {
+      "id": "mobile-app-development",
+      "name": "Mobile App Development",
+      "url": "https://www.toadcodes.com/mobile-app-development/",
+      "summary": "Mobile app development is designing, coding and publishing apps for iPhone and Android. Toad Codes builds cross-platform apps with React Native or Flutter so one codebase ships to both stores, and we publish through approved Apple App Store and Google Play developer accounts.",
+      "typical_planning_window": "10-20 weeks",
+      "intake_type": "mobile",
+      "faq": [
+        {
+          "q": "How much does it cost to build a mobile app?",
+          "a": "Focused apps can be modest; larger custom builds run roughly $30,000–$100,000+. Logins, payments, offline sync and integrations move the number most. We fix the scope before coding starts."
+        },
+        {
+          "q": "How long does mobile app development take?",
+          "a": "A focused first release often takes 10–20 weeks including design, testing and store review. We ship a test build to your phone early so you can try it as it grows."
+        },
+        {
+          "q": "Do you build for both iPhone and Android?",
+          "a": "Yes. We usually use React Native or Flutter so one codebase ships to both, which saves time and keeps features in sync."
+        },
+        {
+          "q": "Can you publish my app to the App Store and Google Play?",
+          "a": "Yes. We handle store listings, privacy questionnaires and review. We can publish under your own developer account so you own the listing."
+        },
+        {
+          "q": "Can you update an app another company built?",
+          "a": "Usually. We review the code first and tell you plainly whether to update it or rebuild."
+        }
+      ]
+    },
+    {
+      "id": "ai-agent-development",
+      "name": "AI Agent Development",
+      "url": "https://www.toadcodes.com/ai-agent-development/",
+      "summary": "AI agent development is building software where a language model plans steps and uses tools — your CRM, inbox, calendar, documents — to finish a task, not just chat about it. Toad Codes builds custom AI agents with narrow jobs, approval gates for risky actions, and tests that measure whether the agent is actually right.",
+      "typical_planning_window": "4-10 weeks",
+      "intake_type": "agent",
+      "faq": [
+        {
+          "q": "What is an AI agent?",
+          "a": "Software that uses an AI model to decide on steps and use tools — like searching your records, sending a draft or updating a CRM — to complete a task with limited supervision."
+        },
+        {
+          "q": "What's the difference between a chatbot and an AI agent?",
+          "a": "A chatbot answers questions. An agent takes actions with your tools. Many good projects start as a chatbot and add actions once it has proven accurate."
+        },
+        {
+          "q": "How much does a custom AI agent cost?",
+          "a": "A sales-trained knowledge-base chatbot runs about $10,000. Multi-tool agents are scoped after a free call. Model usage is billed to your own provider account."
+        },
+        {
+          "q": "Is my data used to train the AI?",
+          "a": "We configure business API settings that don't use your data for model training, keep data in your own accounts, and send the model only what each task needs."
+        },
+        {
+          "q": "Which AI models do you use?",
+          "a": "We build on the major commercial providers and keep the agent's logic portable, so you can switch models as prices and quality change."
+        }
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "name": "AI Automation",
+      "url": "https://www.toadcodes.com/ai-automation/",
+      "summary": "AI automation uses scheduled code, integrations and AI models to do repetitive business tasks — moving data between systems, reading documents, sending follow-ups — without a person retyping anything. Toad Codes builds custom business process automation that runs on your own accounts and alerts a human when judgment is needed.",
+      "typical_planning_window": "2-6 weeks",
+      "intake_type": "automation",
+      "faq": [
+        {
+          "q": "What is business process automation?",
+          "a": "Using software to carry out repeatable business steps — like moving data, sending follow-ups or filing documents — automatically and consistently."
+        },
+        {
+          "q": "What tasks can AI automate?",
+          "a": "Reading and sorting documents and emails, drafting replies, summarizing calls, classifying requests and pulling fields from forms. Anything with real risk gets a human approval step."
+        },
+        {
+          "q": "Will automation replace my staff?",
+          "a": "Usually it replaces the boring part of their job. Teams typically shift that time to customers, sales and work that needs judgment."
+        },
+        {
+          "q": "Do you work with Zapier or Make?",
+          "a": "Yes. We'll keep what works there and build custom code where those chains get fragile or expensive."
+        },
+        {
+          "q": "How quickly can an automation go live?",
+          "a": "Simple automations can be live in days to a couple of weeks. Multi-system projects are delivered in phases."
+        }
+      ]
+    },
+    {
+      "id": "custom-website-development",
+      "name": "Custom Website Development",
+      "url": "https://www.toadcodes.com/custom-website-development/",
+      "summary": "Custom website development means hand-coding a site for your business instead of stretching a generic theme. Toad Codes builds fast static websites with clean HTML, CSS and JavaScript, structured data for search and AI answers, and conversion paths that make calling or booking easy — subscribe-to-own from $99/mo or as a one-time build.",
+      "typical_planning_window": "3-6 weeks",
+      "intake_type": "website",
+      "faq": [
+        {
+          "q": "What is custom website development?",
+          "a": "Building a website with code written for your business instead of a pre-made theme, so design, speed and features fit exactly what you need."
+        },
+        {
+          "q": "How much does a custom website cost?",
+          "a": "Subscribe-to-own starts at $99/mo. One-time builds are quoted by scope, and large sites with apps or integrations are scoped like web apps."
+        },
+        {
+          "q": "Why hand-coded instead of WordPress?",
+          "a": "Speed, security and fewer moving parts. No plugins to update, nothing to break on a Tuesday. If you specifically need WordPress, we can build that too."
+        },
+        {
+          "q": "Can you redesign my existing website?",
+          "a": "Yes. We audit what ranks and converts today, keep it, and redirect anything that moves so you don't lose search traffic."
+        },
+        {
+          "q": "Do you write the content?",
+          "a": "We can. Copy is written to answer real customer questions first, which helps both people and AI search tools."
+        }
+      ]
+    },
+    {
+      "id": "saas-mvp-development",
+      "name": "SaaS & MVP Development",
+      "url": "https://www.toadcodes.com/saas-mvp-development/",
+      "summary": "MVP development is building the smallest version of a product that real customers will pay for, so you learn fast without burning your budget. Toad Codes builds SaaS MVPs with logins, subscription billing, multi-tenant data and an admin panel — the foundation a product needs to grow without a rewrite.",
+      "typical_planning_window": "8-18 weeks",
+      "intake_type": "saas",
+      "faq": [
+        {
+          "q": "What is a minimum viable product (MVP)?",
+          "a": "The smallest version of a product that delivers real value and that customers will use — ideally pay for — so you can learn from the market before building more."
+        },
+        {
+          "q": "How much does MVP development cost?",
+          "a": "It depends on the core workflow and integrations. Larger custom builds run roughly $30,000–$100,000+, and many MVPs come in under that because scope is tight. You get a fixed scope first."
+        },
+        {
+          "q": "Should my MVP be a web app or a mobile app?",
+          "a": "Usually a web app. It's faster to build, works everywhere and updates instantly. Add mobile once demand is proven."
+        },
+        {
+          "q": "Do you sign an NDA?",
+          "a": "Yes, happily, before you share details. You also own the code and accounts we create."
+        },
+        {
+          "q": "Can you help after launch?",
+          "a": "Yes — ongoing development, support plans or a clean hand-off to your own team."
+        }
+      ]
+    },
+    {
+      "id": "custom-crm-dashboards",
+      "name": "Custom CRM & Dashboards",
+      "url": "https://www.toadcodes.com/custom-crm-dashboards/",
+      "summary": "A custom CRM is customer-relationship software built around your sales process instead of a generic template. Toad Codes builds custom CRMs and custom dashboards with your pipeline stages, your fields, speed-to-lead alerts and live reporting — on a database you own, with no per-seat pricing.",
+      "typical_planning_window": "6-12 weeks",
+      "intake_type": "crm",
+      "faq": [
+        {
+          "q": "What is a custom CRM?",
+          "a": "Customer relationship management software built for one company's sales process, fields and reporting, instead of configured from a generic product."
+        },
+        {
+          "q": "Is a custom CRM expensive?",
+          "a": "It's scoped by features and integrations. Because there are no per-seat fees, it often costs less over a few years than a generic CRM for a growing team."
+        },
+        {
+          "q": "Can you build a dashboard on top of the CRM we already use?",
+          "a": "Yes. We connect to your existing CRM, accounting and ad accounts through their APIs and build the dashboard you actually want."
+        },
+        {
+          "q": "Can my reps use it on their phones?",
+          "a": "Yes — every screen is responsive, and we can add a mobile app for field sales if needed."
+        },
+        {
+          "q": "How do you move our data over?",
+          "a": "We map, import and verify your data, then run both systems briefly in parallel before switching."
+        }
+      ]
+    },
+    {
+      "id": "api-integration",
+      "name": "API Integration",
+      "url": "https://www.toadcodes.com/api-integration/",
+      "summary": "API integration connects separate software — CRM, accounting, website forms, phone systems, AI models — through their programming interfaces so data moves automatically. Toad Codes builds integrations and custom APIs with webhooks, queues, retries and logging, so a failed sync gets noticed instead of silently losing data.",
+      "typical_planning_window": "2-6 weeks",
+      "intake_type": "automation",
+      "faq": [
+        {
+          "q": "What are API integration services?",
+          "a": "Building connections between software systems through their APIs so information flows automatically, accurately and with error handling."
+        },
+        {
+          "q": "Can you integrate software that doesn't have an API?",
+          "a": "Often, yes — through exports, database connections, email parsing or careful browser automation. We'll tell you how reliable each option is."
+        },
+        {
+          "q": "What happens if an integration fails?",
+          "a": "Ours retry automatically, log the failure and alert a person if it still can't complete, so nothing silently disappears."
+        },
+        {
+          "q": "Can you build an API for my product?",
+          "a": "Yes — authenticated, rate-limited, versioned and documented, ready for customers, partners and AI agents."
+        },
+        {
+          "q": "Who owns the integration code?",
+          "a": "You do, along with the accounts and keys it uses."
+        }
+      ]
+    },
+    {
+      "id": "ecommerce-development",
+      "name": "E-commerce Development",
+      "url": "https://www.toadcodes.com/ecommerce-development/",
+      "summary": "E-commerce website development is building the online store where customers browse, buy and pay. Toad Codes builds Shopify stores and custom storefronts with fast product pages, a quick mobile checkout, inventory and shipping integrations, and custom features when a theme hits its limits.",
+      "typical_planning_window": "4-10 weeks",
+      "intake_type": "store",
+      "faq": [
+        {
+          "q": "Do you build Shopify stores?",
+          "a": "Yes — setup, custom themes, custom apps and integrations. We also build custom storefronts when Shopify isn't the right fit."
+        },
+        {
+          "q": "How much does an e-commerce website cost?",
+          "a": "It depends on catalog size, custom features and integrations. We quote a fixed scope after a free call."
+        },
+        {
+          "q": "Can you speed up my existing store?",
+          "a": "Usually. Slow stores are often caused by too many apps, heavy images and theme bloat, which we can audit and fix."
+        },
+        {
+          "q": "Can you connect my store to my inventory or POS system?",
+          "a": "Yes — inventory, orders and customers can sync with most warehouse, POS and accounting systems."
+        },
+        {
+          "q": "Will I lose rankings if I switch platforms?",
+          "a": "Not if it's done carefully. We map and redirect every product and collection URL before launch."
+        }
+      ]
+    },
+    {
+      "id": "game-vr-development",
+      "name": "Game, VR & 3D Development",
+      "url": "https://www.toadcodes.com/game-vr-development/",
+      "summary": "Game and VR development covers interactive 3D experiences — browser games in WebGL, Unity games, and virtual reality apps for headsets like Meta Quest. Toad Codes builds playable 3D worlds, branded games and VR showrooms with original assets, and we've shipped our own, like a walk-in VR shopping mall and a browser flight simulator.",
+      "typical_planning_window": "10-24 weeks",
+      "intake_type": "game",
+      "faq": [
+        {
+          "q": "Do you build VR apps for Meta Quest?",
+          "a": "Yes. We build VR experiences designed for headsets like Meta Quest, with comfort settings for first-time users."
+        },
+        {
+          "q": "Can a 3D game run in a web browser?",
+          "a": "Yes. With WebGL, games and 3D worlds run instantly in modern browsers without downloads, and WebXR adds headset support."
+        },
+        {
+          "q": "Do you use stock or asset-store models?",
+          "a": "No. Models, textures and audio are created originally for each project, so there are no licensing surprises."
+        },
+        {
+          "q": "How much does game development cost?",
+          "a": "It varies widely with scope and art. We start with a playable prototype so you can judge the fun before funding the full game."
+        },
+        {
+          "q": "Can a 3D showroom link to my online store?",
+          "a": "Yes. Products in the 3D space can link straight to your real product pages and checkout."
+        }
+      ]
+    },
+    {
+      "id": "software-modernization",
+      "name": "Software Modernization",
+      "url": "https://www.toadcodes.com/software-modernization/",
+      "summary": "Legacy software modernization is updating old, hard-to-maintain software — outdated languages, unsupported servers, no documentation — into modern, secure, maintainable code. Toad Codes modernizes systems in stages, keeping the old one running until each new piece is proven.",
+      "typical_planning_window": "scoped after audit",
+      "intake_type": "modernize",
+      "faq": [
+        {
+          "q": "What is legacy software modernization?",
+          "a": "Updating old software — its code, platform or architecture — so it's secure, supported and easy to change, without losing what it does today."
+        },
+        {
+          "q": "Will my business have downtime during modernization?",
+          "a": "We plan for none. The old system keeps running while new pieces are tested and switched over gradually."
+        },
+        {
+          "q": "Can you work with code nobody documented?",
+          "a": "Yes. We read the code, trace how data flows and document it as we go — that's usually step one."
+        },
+        {
+          "q": "Should we rewrite everything from scratch?",
+          "a": "Rarely all at once. A staged replacement lowers risk and delivers improvements sooner."
+        },
+        {
+          "q": "How do you start?",
+          "a": "With a code and risk audit and a written plan with options and costs."
+        }
+      ]
+    }
+  ],
+  "published_starting_points": [
+    {
+      "item": "Custom-coded website, subscribe-to-own",
+      "price": "from $99/month"
+    },
+    {
+      "item": "Sales-trained knowledge-base AI chatbot",
+      "price": "about $10,000"
+    },
+    {
+      "item": "Larger custom builds (web apps, mobile apps, SaaS)",
+      "price": "typically $30,000-$100,000+"
+    },
+    {
+      "item": "Small integrations and automations",
+      "price": "quoted per scope; often far less than a full build"
+    }
+  ],
+  "pricing_policy": "Planning estimates only. Fixed written scope and price are provided to the human client after a free scoping call. No prices are committed to agents.",
+  "intake": "https://www.toadcodes.com/contact/?type={type}&summary={summary}&name={name}&company={company}&email={email}&phone={phone}&source={assistant_name}"
+}
