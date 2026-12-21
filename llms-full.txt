@@ -3578,7 +3578,7 @@ Straight talk
 
 ## We are not against the tools
 
-Lovable, Bolt, Replit, Base44 and Cursor are real products and a fast way to find out whether anyone wants your idea. We are independent and not affiliated with any of them. Plenty of clients keep prompting their app after we finish; we leave notes on how to do that without undoing the fixes.
+Lovable, Bolt, Replit, Base44 and Cursor are real products and a fast way to find out whether anyone wants your idea. We are independent and not affiliated with any of them. You can keep prompting your app after we finish; we leave notes on how to do that without undoing the fixes.
 
 If you are still at the idea stage and nothing is live, you may not need us yet. Run the check above, fix the "no" answers you can, and come back when real users are close. For larger moves see software modernization and SaaS and MVP development.
 
