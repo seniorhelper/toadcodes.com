@@ -1,6 +1,6 @@
 # Toad Codes
 
-> Custom software development studio headquartered in Denver, Colorado (a brand of Eye To Ad Media), building for clients worldwide. Websites, web apps, iOS and Android apps, AI agents, automation, custom CRMs and dashboards, SaaS MVPs, API integrations, e-commerce, and WebGL/VR/3D. Clients own their code. Phone: 1-800-481-8638.
+> Custom software development studio headquartered in Denver, Colorado, building for clients worldwide. Websites, web apps, iOS and Android apps, AI agents, automation, custom CRMs and dashboards, SaaS MVPs, API integrations, e-commerce, and WebGL/VR/3D. Clients own their code. Phone: 1-800-481-8638.
 
 ## Key facts
 - Headquarters: 1001 Bannock St #660, Denver, CO 80204
@@ -23,6 +23,13 @@
 - [E-commerce Development](https://www.toadcodes.com/ecommerce-development/): Shopify and custom checkouts
 - [Game, VR & 3D Development](https://www.toadcodes.com/game-vr-development/): WebGL, Unity, Meta Quest
 - [Software Modernization](https://www.toadcodes.com/software-modernization/): Rescue the old system
+- [Vibe Code Cleanup](https://www.toadcodes.com/vibe-code-cleanup/): Vibe code cleanup for apps built with Lovable, Bolt, Replit, Base44 or Cursor. Keep what works, fix what is dangerous, own the code. Free readiness check.
+- [AI Chatbot Development](https://www.toadcodes.com/ai-chatbot-development/): Custom AI chatbot development: a sales-trained knowledge-base bot, about $10,000, with discovery questions, objection handling and human handoff.
+- [AI Voice Agent Development](https://www.toadcodes.com/ai-voice-agent-development/): AI voice agent development for inbound calls: call flow, emergency routing, human handoff, AI disclosure and consent notes, plus a missed-call calculator.
+- [MCP Server Development](https://www.toadcodes.com/mcp-server-development/): MCP server development for business data: read and write tools, sign-in, scopes, logs and prompt-injection defenses. Connect Claude or ChatGPT safely.
+- [Agent-Ready Website](https://www.toadcodes.com/agent-ready-website/): Agent-ready website work graded by evidence: what is proven, experimental or hype. llms.txt, WebMCP, structured data and a free 10-point score.
+- [Contractor Software Development](https://www.toadcodes.com/contractor-software-development/): Contractor software development from a former plumbing and remodeling sales manager. When to buy Jobber, bolt on or build, plus a break-even tool.
+- [Software Maintenance Services](https://www.toadcodes.com/software-maintenance-services/): Software maintenance services and app support: updates, monitoring, certificates, backups, store rules. We take over existing apps after a takeover audit.
 
 ## Tools
 - [Build Blueprint](https://www.toadcodes.com/software-development-cost/): planning estimate for phases, timeline window and starting price
@@ -34,6 +41,11 @@
 - [Custom Software vs Off-the-Shelf: How to Decide](https://www.toadcodes.com/guides/custom-software-vs-off-the-shelf/): Should you buy software or build it? A plain-English way to decide between custom software and off-the-shelf tools, with a 3-year cost comparison method.
 - [Web App vs Mobile App: Which to Build First?](https://www.toadcodes.com/guides/web-app-vs-mobile-app/): Web app or mobile app? Compare cost, speed, reach and features, and see when a web app is enough and when you truly need iOS and Android apps.
 - [How to Make Your Business AI-Agent Ready](https://www.toadcodes.com/guides/make-your-business-ai-agent-ready/): AI assistants now research businesses for people. How to make your website readable and actionable by AI agents: structured data, llms.txt and safe intake.
+- [Vibe coding security checklist](https://www.toadcodes.com/guides/vibe-coding-security-checklist/): A vibe coding security checklist anyone can run on their own app: exposed keys, Supabase RLS, payments, spending caps, backups. Plain steps, no code reading.
+- [Vibe code cleanup cost](https://www.toadcodes.com/guides/vibe-code-cleanup-cost/): Vibe code cleanup cost, from published prices we checked in December 2026. What moves the price, a repair vs rebuild formula, and how to cut your bill.
+- [What is an MCP server](https://www.toadcodes.com/guides/what-is-an-mcp-server/): What is an MCP server? A plain-English guide for business owners: analogies, six uses by department, risks, questions to ask and a do-you-need-one path.
+- [AI receptionist: build vs buy](https://www.toadcodes.com/guides/ai-receptionist-build-vs-buy/): AI receptionist build vs buy: published vendor prices checked December 2026, a decision tree, hidden costs, vendor questions and a 90-day test plan.
+- [Who owns the code](https://www.toadcodes.com/guides/who-owns-the-code/): Who owns the code in a software development contract? US copyright basics, 12 things to put in writing, accounts to own, red flags, handover checklist.
 
 ## Machine-readable
 - [agents.json](https://www.toadcodes.com/agents.json): services, starting points, intake rules for AI agents

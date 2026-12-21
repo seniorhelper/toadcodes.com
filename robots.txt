@@ -1,8 +1,9 @@
 # Toad Codes welcomes search engines, AI crawlers and AI agents.
-# Agent catalog: /agents.json  |  LLM summary: /llms.txt  |  Full text: /llms-full.txt
+# Agent catalog: /agents.json  |  LLM summary: /llms.txt  |  Full text: /llms-full.txt  |  Agent guide: /agents.md
 
 User-agent: *
 Allow: /
+Disallow: /assets/play-frame.html
 
 User-agent: GPTBot
 Allow: /

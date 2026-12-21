@@ -12,11 +12,15 @@
         "webapp",
         "mobile",
         "agent",
+        "chatbot",
+        "voice",
         "automation",
         "saas",
         "crm",
         "store",
         "game",
+        "rescue",
+        "maintain",
         "modernize",
         "other"
       ]

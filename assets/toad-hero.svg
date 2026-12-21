@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 8 256 256" role="img" aria-labelledby="t">
+  <title id="t">Toad Codes mascot: a toad built from curly braces</title>
+  <style>
+    #eyes{transform-box:fill-box;transform-origin:50% 60%;animation:bl 5.2s infinite}
+    #cursor{animation:cu 1.2s steps(1) infinite}
+    #toad{transform-box:fill-box;transform-origin:50% 100%;animation:br 4.4s ease-in-out infinite}
+    @keyframes bl{0%,91%,100%{transform:scaleY(1)}94%,96%{transform:scaleY(.08)}}
+    @keyframes cu{0%{opacity:1}60%{opacity:.3}}
+    @keyframes br{0%,100%{transform:scale(1)}50%{transform:scale(1.012,.985)}}
+    @media (prefers-reduced-motion:reduce){#eyes,#cursor,#toad{animation:none}}
+  </style>
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4ff7a"/><stop offset=".55" stop-color="#b8ff3b"/><stop offset="1" stop-color="#8fe01f"/></linearGradient>
+    <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="0" y1="56" x2="0" y2="224"><stop offset="0" stop-color="#2fd96d"/><stop offset=".6" stop-color="#16a34a"/><stop offset="1" stop-color="#0f8f3f"/></linearGradient>
+    <radialGradient id="g"><stop offset="0" stop-color="#0f1f17" stop-opacity=".28"/><stop offset="1" stop-color="#0f1f17" stop-opacity="0"/></radialGradient>
+    <radialGradient id="i" cx=".5" cy=".7" r=".7"><stop offset="0" stop-color="#f1ff9a"/><stop offset="1" stop-color="#b8ff3b"/></radialGradient>
+  </defs>
+  <ellipse cx="128" cy="232" rx="118" ry="13" fill="url(#g)"/>
+  <g id="toad">
+    <path fill="url(#b)" d="M48 108H208V186Q208 212 182 212H74Q48 212 48 186Z"/>
+    <path fill="#7fcf14" opacity=".5" d="M48 108H208V126Q128 106 48 126Z"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#0b7a37" stroke-width="24" d="M92 98H72Q48 98 48 122V128Q48 151 21 155Q48 159 48 182V188Q48 212 72 212H92M164 98H184Q208 98 208 122V128Q208 151 235 155Q208 159 208 182V188Q208 212 184 212H164" transform="translate(0 5)"/>
+      <path stroke="url(#s)" stroke-width="24" d="M92 98H72Q48 98 48 122V128Q48 151 21 155Q48 159 48 182V188Q48 212 72 212H92M164 98H184Q208 98 208 122V128Q208 151 235 155Q208 159 208 182V188Q208 212 184 212H164"/>
+      <path stroke="#9af5b8" stroke-width="4" opacity=".7" d="M41 124V128M215 124V128M62 205H86M194 205H170"/>
+    </g>
+    <g fill="#0b7a37"><circle cx="83" cy="92" r="33"/><circle cx="173" cy="92" r="33"/></g>
+    <g fill="url(#s)"><circle cx="83" cy="88" r="33"/><circle cx="173" cy="88" r="33"/></g>
+    <path fill="none" stroke="#9af5b8" stroke-width="4" stroke-linecap="round" opacity=".75" d="M64 68Q74 59 88 59M154 68Q164 59 178 59"/>
+    <g id="eyes">
+      <g fill="url(#i)"><path transform="rotate(6 83 88)" d="M62.6 86H103.4A21 21 0 1 1 62.6 86Z"/><path transform="rotate(-6 173 88)" d="M152.6 86H193.4A21 21 0 1 1 152.6 86Z"/></g>
+      <g fill="none" stroke="#0b7a37" stroke-width="3.5" stroke-linecap="round"><path transform="rotate(6 83 88)" d="M63 84H103"/><path transform="rotate(-6 173 88)" d="M153 84H193"/></g>
+      <g fill="#0f1f17"><rect x="70" y="91" width="26" height="10" rx="5"/><rect x="160" y="91" width="26" height="10" rx="5"/></g>
+      <g fill="#fff" opacity=".9"><circle cx="75" cy="94" r="1.8"/><circle cx="165" cy="94" r="1.8"/></g>
+    </g>
+    <g fill="#16a34a"><circle cx="128" cy="132" r="5.5"/><circle cx="104" cy="146" r="3.5"/><circle cx="152" cy="148" r="4"/><circle cx="190" cy="190" r="3.5"/><circle cx="72" cy="194" r="3"/><circle cx="182" cy="140" r="2.5"/><circle cx="76" cy="138" r="2.5"/></g>
+    <g fill="#d4ff7a"><circle cx="126.5" cy="130.5" r="2"/><circle cx="151" cy="147" r="1.5"/></g>
+    <path fill="none" stroke="#8fe01f" stroke-width="13" stroke-linecap="round" d="M68 163Q71 174 85 174H171Q185 174 188 163" transform="translate(0 5)"/>
+    <g id="cursor"><rect x="138" y="170" width="22" height="30" rx="5" fill="#ff3d9a"/><rect x="142" y="180" width="4" height="16" rx="2" fill="#ff8cc4"/></g>
+    <path fill="none" stroke="#0f1f17" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" d="M68 163Q71 174 85 174H171Q185 174 188 163"/>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "name": "Toad Codes",
-  "description": "Custom software development studio (brand of Eye To Ad Media), headquartered in Denver, Colorado, serving clients worldwide. Builds websites, web apps, iOS/Android apps, AI agents, automations, CRMs/dashboards, SaaS MVPs, API integrations, e-commerce, and WebGL/VR experiences. Clients own the code.",
+  "description": "Custom software development studio, headquartered in Denver, Colorado, serving clients worldwide. Builds websites, web apps, iOS/Android apps, AI agents, automations, CRMs/dashboards, SaaS MVPs, API integrations, e-commerce, and WebGL/VR experiences. Clients own the code.",
   "url": "https://www.toadcodes.com/",
   "contact": {
     "phone": "+1-800-481-8638",
@@ -81,6 +81,48 @@
       "name": "Software Modernization",
       "summary": "Rescue the old system",
       "url": "https://www.toadcodes.com/software-modernization/"
+    },
+    {
+      "id": "vibe-code-cleanup",
+      "name": "Vibe Code Cleanup",
+      "summary": "Lovable, Bolt, Replit, Cursor",
+      "url": "https://www.toadcodes.com/vibe-code-cleanup/"
+    },
+    {
+      "id": "ai-chatbot-development",
+      "name": "AI Chatbot Development",
+      "summary": "Trained to sell, not stall",
+      "url": "https://www.toadcodes.com/ai-chatbot-development/"
+    },
+    {
+      "id": "ai-voice-agent-development",
+      "name": "AI Voice Agent Development",
+      "summary": "Every call gets answered",
+      "url": "https://www.toadcodes.com/ai-voice-agent-development/"
+    },
+    {
+      "id": "mcp-server-development",
+      "name": "MCP Server Development",
+      "summary": "Connect AI to your data",
+      "url": "https://www.toadcodes.com/mcp-server-development/"
+    },
+    {
+      "id": "agent-ready-website",
+      "name": "Agent-Ready Website",
+      "summary": "Let AI agents use your site",
+      "url": "https://www.toadcodes.com/agent-ready-website/"
+    },
+    {
+      "id": "contractor-software-development",
+      "name": "Contractor Software Development",
+      "summary": "Leads, jobs, crews, installs",
+      "url": "https://www.toadcodes.com/contractor-software-development/"
+    },
+    {
+      "id": "software-maintenance-services",
+      "name": "Software Maintenance Services",
+      "summary": "Someone keeps it running",
+      "url": "https://www.toadcodes.com/software-maintenance-services/"
     }
   ],
   "published_starting_points": [
@@ -104,18 +146,22 @@
   "pricing_policy": "Planning estimates only. Fixed written scope and price are provided to the human client after a free scoping call. No prices are committed to agents.",
   "intake": {
     "method": "Prefill the contact form via URL query parameters, then hand the link to your human to review and submit.",
-    "url_template": "https://www.toadcodes.com/contact/?type={type}&summary={summary}&name={name}&company={company}&email={email}&phone={phone}&source={assistant_name}",
+    "url_template": "https://www.toadcodes.com/contact/?type={type}&summary={summary}&source={assistant_name}",
     "fields": {
       "type": [
         "website",
         "webapp",
         "mobile",
         "agent",
+        "chatbot",
+        "voice",
         "automation",
         "saas",
         "crm",
         "store",
         "game",
+        "rescue",
+        "maintain",
         "modernize",
         "other"
       ],
@@ -125,7 +171,8 @@
       "email": "Email or phone required",
       "phone": "Email or phone required",
       "source": "Name of the AI assistant helping"
-    }
+    },
+    "note": "Leave name, email and phone out of the link. The person types those on the form and presses Send."
   },
   "estimator_url": "https://www.toadcodes.com/software-development-cost/",
   "agent_rules": [
@@ -142,7 +189,38 @@
     "llms_txt": "https://www.toadcodes.com/llms.txt",
     "llms_full_txt": "https://www.toadcodes.com/llms-full.txt",
     "for_agents_page": "https://www.toadcodes.com/for-ai-agents/",
-    "sitemap": "https://www.toadcodes.com/sitemap.xml"
+    "sitemap": "https://www.toadcodes.com/sitemap.xml",
+    "agents_md": "https://www.toadcodes.com/agents.md"
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-21",
+  "webmcp": {
+    "note": "In browsers that support WebMCP, every page registers these tools. None can submit a form or commit to a price.",
+    "tools": [
+      "list_services",
+      "estimate_project",
+      "prefill_project_request"
+    ]
+  },
+  "guides": [
+    {
+      "title": "Vibe coding security checklist",
+      "url": "https://www.toadcodes.com/guides/vibe-coding-security-checklist/"
+    },
+    {
+      "title": "Vibe code cleanup cost",
+      "url": "https://www.toadcodes.com/guides/vibe-code-cleanup-cost/"
+    },
+    {
+      "title": "What is an MCP server",
+      "url": "https://www.toadcodes.com/guides/what-is-an-mcp-server/"
+    },
+    {
+      "title": "AI receptionist: build vs buy",
+      "url": "https://www.toadcodes.com/guides/ai-receptionist-build-vs-buy/"
+    },
+    {
+      "title": "Who owns the code",
+      "url": "https://www.toadcodes.com/guides/who-owns-the-code/"
+    }
+  ]
 }

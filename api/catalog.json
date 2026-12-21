@@ -1,6 +1,6 @@
 {
   "provider": "Toad Codes",
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "currency": "USD",
   "service_area": "Worldwide (headquartered in Denver, Colorado, US)",
   "services": [
@@ -361,6 +361,260 @@
         {
           "q": "How do you start?",
           "a": "With a code and risk audit and a written plan with options and costs."
+        }
+      ]
+    },
+    {
+      "id": "vibe-code-cleanup",
+      "name": "Vibe Code Cleanup",
+      "url": "https://www.toadcodes.com/vibe-code-cleanup/",
+      "summary": "Vibe code cleanup is a developer review and repair of an app built mostly with AI tools like Lovable, Bolt, Replit, Base44 or Cursor. We keep what works, fix the dangerous parts first (exposed keys, open data, unverified payments), and hand back code, accounts and notes you own. Scope and fixed price come before any work starts.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "modernize",
+      "faq": [
+        {
+          "q": "What is vibe code cleanup?",
+          "a": "A developer review and repair of an app built mostly with AI tools. We find what is dangerous or fragile, fix the risky parts first, add tests around the paths that matter and hand back code and accounts you own."
+        },
+        {
+          "q": "Can you fix an app built with Lovable, Bolt, Replit, Base44 or Cursor?",
+          "a": "Usually yes. We work from the code, which most of these tools can export or sync to a repository. We are independent and not affiliated with any of them."
+        },
+        {
+          "q": "Do I need to rebuild my vibe coded app?",
+          "a": "Often not. If the core logic does what you need, we repair. If the data model cannot support the product, we say so and quote a rebuild. The decision rule is on this page."
+        },
+        {
+          "q": "What access do you need, and is it safe to share?",
+          "a": "Read access to the code repository and team access to hosting and the database, with roles you choose. Never send anyone a password. We use invitations and separate keys, and you remove them when we finish."
+        },
+        {
+          "q": "How much does vibe code cleanup cost?",
+          "a": "Scoped after a free call, fixed price in writing before work starts. Published prices from other providers are in our cost guide, with links and the month we checked."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "It depends on size and risk. Urgent items like exposed keys are handled first. You get a timeline with the fixed scope before any work begins."
+        },
+        {
+          "q": "Can I keep using the AI tool afterward?",
+          "a": "Yes. We leave notes on how to keep building without undoing the fixes, and tests that catch regressions."
+        }
+      ]
+    },
+    {
+      "id": "ai-chatbot-development",
+      "name": "AI Chatbot Development",
+      "url": "https://www.toadcodes.com/ai-chatbot-development/",
+      "summary": "AI chatbot development is building a website chatbot trained on your own business content so it answers accurately and moves visitors toward a booked call. Our sales-trained knowledge-base bot is about $10,000. The difference is the sales training: discovery questions, objection handling, and knowing when to stop selling and hand off to a person.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "agent",
+      "faq": [
+        {
+          "q": "How much does a custom AI chatbot cost?",
+          "a": "Our sales-trained knowledge-base chatbot is about $10,000. Bots with extra integrations are scoped after a free call. Model usage is billed by the AI provider to your account."
+        },
+        {
+          "q": "What is a sales-trained chatbot?",
+          "a": "A bot with discovery questions, objection handling and handoff rules written by someone who has managed sales teams, not just a search over your FAQ."
+        },
+        {
+          "q": "What is a knowledge-base chatbot?",
+          "a": "A bot that answers from your own content and says it is not sure when the answer is missing."
+        },
+        {
+          "q": "Will it make things up?",
+          "a": "It is built to answer only from your material, and to hand off when it does not know. We test it against real questions before launch."
+        },
+        {
+          "q": "What is the difference between a chatbot and an AI agent?",
+          "a": "A chatbot holds the conversation. An agent also takes actions in your tools. See our AI agent development page."
+        },
+        {
+          "q": "Can I read the chats?",
+          "a": "Yes. Transcripts are how the bot improves."
+        },
+        {
+          "q": "Do I own the bot?",
+          "a": "Yes. You own the code, content and accounts."
+        }
+      ]
+    },
+    {
+      "id": "ai-voice-agent-development",
+      "name": "AI Voice Agent Development",
+      "url": "https://www.toadcodes.com/ai-voice-agent-development/",
+      "summary": "AI voice agent development is building a phone assistant that answers calls, asks the right questions, books or routes the job and hands off to a person when it should. We start with inbound calls: the missed-call problem is real and the rules are simpler. A good agent says it is AI, never traps callers and always has a way out to a human.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "agent",
+      "faq": [
+        {
+          "q": "What is an AI voice agent?",
+          "a": "Software that answers phone calls in a natural voice, asks questions, books or routes the job and passes the caller to a person when needed."
+        },
+        {
+          "q": "Does the agent tell callers it is AI?",
+          "a": "Yes. We build it to say so in the first sentence and to let callers reach a person at any time."
+        },
+        {
+          "q": "Can an AI voice agent make outbound calls?",
+          "a": "The FCC ruled in February 2024 that AI-generated voices count as artificial voices under the TCPA, so consent rules apply. We focus on inbound. Check with your attorney before any outbound use."
+        },
+        {
+          "q": "How much does a voice agent cost?",
+          "a": "Scoped after a free call, with a fixed price in writing before work starts. Model, phone and speech usage are billed by those providers."
+        },
+        {
+          "q": "Should I just buy an AI receptionist?",
+          "a": "If your calls are simple and you need no custom integrations, often yes. See our build vs buy guide for published vendor prices and a 90-day test."
+        },
+        {
+          "q": "Can I record calls?",
+          "a": "Recording laws differ by state. Some require everyone on the call to agree. Ask your attorney before turning it on."
+        }
+      ]
+    },
+    {
+      "id": "mcp-server-development",
+      "name": "MCP Server Development",
+      "url": "https://www.toadcodes.com/mcp-server-development/",
+      "summary": "MCP server development means building a small, controlled doorway between an AI assistant and your business data. The Model Context Protocol is an open standard, so one server can work with several assistants, including Claude and ChatGPT. We design which questions the assistant may ask, which actions it may take, who is signed in, and what gets logged.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "automation",
+      "faq": [
+        {
+          "q": "What is MCP server development?",
+          "a": "Building a controlled connection that lets an AI assistant read data from, or take limited actions in, your business systems through named tools, with sign-in and logs."
+        },
+        {
+          "q": "Do I need a custom MCP server, or is an existing one enough?",
+          "a": "If the tool you use already offers one and it covers your questions, use it. Custom makes sense when your data sits in a database or internal app, or needs per-user limits."
+        },
+        {
+          "q": "What is the difference between read tools and write tools?",
+          "a": "Read tools look things up and change nothing. Write tools create, edit, send or delete. We ship read tools first and put approvals on risky write tools."
+        },
+        {
+          "q": "How do you handle prompt injection?",
+          "a": "We keep write tools narrow, require approval for risky actions, treat returned text as data and log every call. No filter is perfect, so the design limits the damage."
+        },
+        {
+          "q": "Can ChatGPT and Claude both use the same server?",
+          "a": "MCP is an open standard, so one server can serve several assistants. Which assistants and plans support it changes, so check their current documentation."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "Small integrations and read-only servers are often far less than a full custom build. Larger servers are scoped individually. Fixed price in writing before work starts."
+        },
+        {
+          "q": "Who owns the server?",
+          "a": "You do: the code, hosting accounts and documentation."
+        }
+      ]
+    },
+    {
+      "id": "agent-ready-website",
+      "name": "Agent-Ready Website",
+      "url": "https://www.toadcodes.com/agent-ready-website/",
+      "summary": "An agent-ready website states its key facts in plain text, marks them up with structured data, lets crawlers in on purpose, works without fancy scripts, and gives software a safe way to start a request. Some of that is proven. Some is experimental. Some is hype. We sort them for you and build the parts that pay off.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "website",
+      "faq": [
+        {
+          "q": "What is an agent-ready website?",
+          "a": "A site whose facts are clear text, marked up with structured data, open to crawlers on purpose, usable without heavy scripts, and offering a safe way for software to start a request that a person confirms."
+        },
+        {
+          "q": "Does llms.txt help AI citations?",
+          "a": "Evidence is weak. A study cited by GenReady's 2026 roundup of about 300,000 domains found no measurable citation effect. It is cheap to add, so we include it without promising results."
+        },
+        {
+          "q": "What is WebMCP?",
+          "a": "A draft proposal that lets a web page register tools a browser's assistant can use. Chrome documents it as an origin trial subject to change, and we have not seen it ship in other browsers."
+        },
+        {
+          "q": "Is WebMCP worth building now?",
+          "a": "As a small, feature-detected add-on, yes, because it is cheap and invisible where unsupported. It should not replace the proven basics."
+        },
+        {
+          "q": "Can you guarantee AI assistants will recommend my business?",
+          "a": "No, and nobody honestly can. Clear, accurate pages help people, search and assistants alike."
+        },
+        {
+          "q": "Can I see what you run on your own site?",
+          "a": "Yes. Open /agents.json and /llms.txt, and read the page for AI agents."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "Websites start at $99 a month on subscribe-to-own. Work added to an existing site is scoped after a free call, fixed price in writing before work starts."
+        }
+      ]
+    },
+    {
+      "id": "contractor-software-development",
+      "name": "Contractor Software Development",
+      "url": "https://www.toadcodes.com/contractor-software-development/",
+      "summary": "Contractor software development means building the app or CRM around how a contracting company really sells and installs: lead intake, set, run, sold, cancelled, change orders, job photos, commissions and the install calendar. Most contractors should start with Jobber, Housecall Pro or ServiceTitan. Custom makes sense when your process does not fit their template.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "crm",
+      "faq": [
+        {
+          "q": "Should a contractor build custom software?",
+          "a": "Usually not at first. Platforms like Jobber, Housecall Pro and ServiceTitan fit many service companies. Consider custom or a bolt-on when your sales process does not fit their template, reps avoid the tool, or seat fees and double entry cost more over five years than a build."
+        },
+        {
+          "q": "What is a bolt-on?",
+          "a": "A small custom tool that connects to the platform you already use through its API. It fixes one painful step, such as estimate follow-up or commission math, without replacing everything."
+        },
+        {
+          "q": "How much does custom contractor software cost?",
+          "a": "Larger custom builds typically run $30,000 to $100,000+. Small integrations and automations are often far less. Everything is scoped after a free call, with a fixed price in writing before work starts."
+        },
+        {
+          "q": "What is the difference between set, run and sold?",
+          "a": "Set means an appointment was booked. Run means the rep actually sat down with the customer. Sold means a signed deal. Tracking them separately shows whether the problem is lead quality, confirmation, or closing."
+        },
+        {
+          "q": "Can custom software connect to Jobber or QuickBooks?",
+          "a": "Often yes, when the product has an API. We check what the API allows before promising anything."
+        },
+        {
+          "q": "Do I own the code?",
+          "a": "Yes. You own the code, accounts and documentation, with scope fixed in writing before coding."
+        }
+      ]
+    },
+    {
+      "id": "software-maintenance-services",
+      "name": "Software Maintenance Services",
+      "url": "https://www.toadcodes.com/software-maintenance-services/",
+      "summary": "Software maintenance services keep an app or website running after launch: security updates, dependency upgrades, certificate and domain renewals, store-rule compliance, monitoring, backups and small fixes. We will also take over software someone else built, but only if a takeover audit says it is healthy enough to carry. If it is not, we tell you what it would take.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "modernize",
+      "faq": [
+        {
+          "q": "What do software maintenance services include?",
+          "a": "Security and dependency updates, monitoring, certificate and domain renewals, backups with restore tests, store requirement updates, small fixes and a monthly report."
+        },
+        {
+          "q": "Can you take over an app someone else built?",
+          "a": "Yes, if a takeover audit shows it is healthy enough to carry. If not, we lay out what it would take or whether to rebuild."
+        },
+        {
+          "q": "How much is a maintenance plan?",
+          "a": "Scope and price are set after the takeover audit, with a fixed price in writing before work starts."
+        },
+        {
+          "q": "What happens if nobody maintains my app?",
+          "a": "Dependencies age, certificates expire, store requirements change and outside APIs get retired. Eventually updates stop being routine."
+        },
+        {
+          "q": "Do I need to own the code first?",
+          "a": "You need access to the code and accounts. If you are unsure who owns what, read our who-owns-the-code guide."
+        },
+        {
+          "q": "What if the app is not worth saving?",
+          "a": "We say so and explain the options, including leaving it alone."
         }
       ]
     }

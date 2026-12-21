@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 256 256" role="img" aria-labelledby="t">
+  <title id="t">Toad Codes</title>
+  <path fill="#b8ff3b" d="M48 108H208V186Q208 212 182 212H74Q48 212 48 186Z"/>
+  <path fill="none" stroke="#16a34a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" d="M92 98H72Q48 98 48 122V128Q48 151 21 155Q48 159 48 182V188Q48 212 72 212H92M164 98H184Q208 98 208 122V128Q208 151 235 155Q208 159 208 182V188Q208 212 184 212H164"/>
+  <g fill="#16a34a"><circle cx="83" cy="88" r="33"/><circle cx="173" cy="88" r="33"/></g>
+  <g fill="#b8ff3b"><path transform="rotate(6 83 88)" d="M62.6 86H103.4A21 21 0 1 1 62.6 86Z"/><path transform="rotate(-6 173 88)" d="M152.6 86H193.4A21 21 0 1 1 152.6 86Z"/></g>
+  <g fill="#0f1f17"><rect x="70" y="91" width="26" height="10" rx="5"/><rect x="160" y="91" width="26" height="10" rx="5"/></g>
+  <g fill="#16a34a"><circle cx="128" cy="132" r="5.5"/><circle cx="104" cy="146" r="3.5"/><circle cx="152" cy="148" r="4"/></g>
+  <rect fill="#ff3d9a" x="138" y="170" width="22" height="30" rx="5"/>
+  <path fill="none" stroke="#0f1f17" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" d="M68 163Q71 174 85 174H171Q185 174 188 163"/>
+</svg>

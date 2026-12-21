@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://clients.eyetoad.com; frame-src 'self'; manifest-src 'self'; form-action 'self' https://clients.eyetoad.com; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP Server Development | Toad Codes</title>
+<meta name="description" content="MCP server development for business data: read and write tools, sign-in, scopes, logs and prompt-injection defenses. Connect Claude or ChatGPT safely.">
+<link rel="canonical" href="https://www.toadcodes.com/mcp-server-development/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#b8ff3b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toad Codes">
+<meta property="og:title" content="MCP Server Development | Toad Codes">
+<meta property="og:description" content="MCP server development for business data: read and write tools, sign-in, scopes, logs and prompt-injection defenses. Connect Claude or ChatGPT safely.">
+<meta property="og:url" content="https://www.toadcodes.com/mcp-server-development/">
+<meta property="og:image" content="https://www.toadcodes.com/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MCP Server Development | Toad Codes">
+<meta name="twitter:description" content="MCP server development for business data: read and write tools, sign-in, scopes, logs and prompt-injection defenses. Connect Claude or ChatGPT safely.">
+<meta name="twitter:image" content="https://www.toadcodes.com/assets/og.png">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/json" href="/agents.json" title="Machine-readable service catalog for AI agents">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable site summary">
+<link rel="stylesheet" href="/assets/tc.css?v=2.0">
+<style>:root{--acc:#0e7490;--acc-soft:#e6f1f3}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "ProfessionalService"], "@id": "https://www.toadcodes.com/#org", "name": "Toad Codes", "alternateName": "toadcodes", "url": "https://www.toadcodes.com/", "logo": "https://www.toadcodes.com/assets/icon-512.png", "image": "https://www.toadcodes.com/assets/og.png", "telephone": "+1-800-481-8638", "description": "Custom software development studio: web apps, mobile apps, AI agents, automation, custom websites and integrations.", "address": {"@type": "PostalAddress", "streetAddress": "1001 Bannock St #660", "addressLocality": "Denver", "addressRegion": "CO", "postalCode": "80204", "addressCountry": "US"}, "areaServed": "Worldwide", "contactPoint": {"@type": "ContactPoint", "telephone": "+1-800-481-8638", "contactType": "sales", "availableLanguage": ["English"]}, "knowsAbout": ["custom software development", "web application development", "mobile app development", "AI agent development", "business process automation", "API integration", "SaaS development", "WebGL and VR development", "AI chatbot development", "AI voice agents", "Model Context Protocol servers", "agent-ready websites", "AI-generated code cleanup", "contractor software", "software maintenance"], "founder": {"@type": "Person", "name": "Zachary Tye Wennstedt", "url": "https://www.toadcodes.com/about/"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Software development services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom software", "url": "https://www.toadcodes.com/custom-software-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web apps", "url": "https://www.toadcodes.com/web-app-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile apps", "url": "https://www.toadcodes.com/mobile-app-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "SaaS & MVPs", "url": "https://www.toadcodes.com/saas-mvp-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Websites", "url": "https://www.toadcodes.com/custom-website-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "E-commerce", "url": "https://www.toadcodes.com/ecommerce-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Games, VR & 3D", "url": "https://www.toadcodes.com/game-vr-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI agents", "url": "https://www.toadcodes.com/ai-agent-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI chatbots", "url": "https://www.toadcodes.com/ai-chatbot-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI voice agents", "url": "https://www.toadcodes.com/ai-voice-agent-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI automation", "url": "https://www.toadcodes.com/ai-automation/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "MCP servers", "url": "https://www.toadcodes.com/mcp-server-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Agent-ready websites", "url": "https://www.toadcodes.com/agent-ready-website/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI-built app cleanup", "url": "https://www.toadcodes.com/vibe-code-cleanup/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Modernize old software", "url": "https://www.toadcodes.com/software-modernization/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Maintenance & takeover", "url": "https://www.toadcodes.com/software-maintenance-services/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "API integration", "url": "https://www.toadcodes.com/api-integration/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CRM & dashboards", "url": "https://www.toadcodes.com/custom-crm-dashboards/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Contractors", "url": "https://www.toadcodes.com/contractor-software-development/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Denver businesses", "url": "https://www.toadcodes.com/denver-software-development/"}}]}}, {"@type": "WebSite", "@id": "https://www.toadcodes.com/#site", "url": "https://www.toadcodes.com/", "name": "Toad Codes", "publisher": {"@id": "https://www.toadcodes.com/#org"}}, {"@type": "WebPage", "@id": "https://www.toadcodes.com/mcp-server-development/#page", "url": "https://www.toadcodes.com/mcp-server-development/", "name": "MCP Server Development | Toad Codes", "description": "MCP server development for business data: read and write tools, sign-in, scopes, logs and prompt-injection defenses. Connect Claude or ChatGPT safely.", "isPartOf": {"@id": "https://www.toadcodes.com/#site"}, "inLanguage": "en-US", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer", "h1"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.toadcodes.com/"}, {"@type": "ListItem", "position": 2, "name": "MCP Server Development", "item": "https://www.toadcodes.com/mcp-server-development/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is MCP server development?", "acceptedAnswer": {"@type": "Answer", "text": "Building a controlled connection that lets an AI assistant read data from, or take limited actions in, your business systems through named tools, with sign-in and logs."}}, {"@type": "Question", "name": "Do I need a custom MCP server, or is an existing one enough?", "acceptedAnswer": {"@type": "Answer", "text": "If the tool you use already offers one and it covers your questions, use it. Custom makes sense when your data sits in a database or internal app, or needs per-user limits."}}, {"@type": "Question", "name": "What is the difference between read tools and write tools?", "acceptedAnswer": {"@type": "Answer", "text": "Read tools look things up and change nothing. Write tools create, edit, send or delete. We ship read tools first and put approvals on risky write tools."}}, {"@type": "Question", "name": "How do you handle prompt injection?", "acceptedAnswer": {"@type": "Answer", "text": "We keep write tools narrow, require approval for risky actions, treat returned text as data and log every call. No filter is perfect, so the design limits the damage."}}, {"@type": "Question", "name": "Can ChatGPT and Claude both use the same server?", "acceptedAnswer": {"@type": "Answer", "text": "MCP is an open standard, so one server can serve several assistants. Which assistants and plans support it changes, so check their current documentation."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Small integrations and read-only servers are often far less than a full custom build. Larger servers are scoped individually. Fixed price in writing before work starts."}}, {"@type": "Question", "name": "Who owns the server?", "acceptedAnswer": {"@type": "Answer", "text": "You do: the code, hosting accounts and documentation."}}]}, {"@type": "Service", "name": "MCP Server Development", "serviceType": "MCP server development", "provider": {"@id": "https://www.toadcodes.com/#org"}, "areaServed": "Worldwide", "url": "https://www.toadcodes.com/mcp-server-development/", "description": "MCP server development for business data: read and write tools, sign-in, scopes, logs and prompt-injection defenses. Connect Claude or ChatGPT safely."}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="Toad Codes home"><img src="/assets/logo.svg" alt="Toad Codes" width="280" height="46"></a>
+  <nav class="nav" aria-label="Main">
+   <div class="dd"><button type="button" aria-expanded="false" aria-controls="mega">Services</button><div class="mega" id="mega"><div class="mcol"><p>Build</p><a href="/custom-software-development/"><b>Custom software</b><span>Built around how you work</span></a><a href="/web-app-development/"><b>Web apps</b><span>Portals, booking, internal tools</span></a><a href="/mobile-app-development/"><b>Mobile apps</b><span>iOS + Android</span></a><a href="/saas-mvp-development/"><b>SaaS &amp; MVPs</b><span>Launch the paid version first</span></a><a href="/custom-website-development/"><b>Websites</b><span>Hand-coded and fast</span></a><a href="/ecommerce-development/"><b>E-commerce</b><span>Shopify and custom checkout</span></a><a href="/game-vr-development/"><b>Games, VR &amp; 3D</b><span>WebGL, Unity, Quest</span></a></div><div class="mcol"><p>AI</p><a href="/ai-agent-development/"><b>AI agents</b><span>Agents that do real work</span></a><a href="/ai-chatbot-development/"><b>AI chatbots</b><span>Trained to sell, not stall</span></a><a href="/ai-voice-agent-development/"><b>AI voice agents</b><span>Every call gets answered</span></a><a href="/ai-automation/"><b>AI automation</b><span>Kill the copy-paste work</span></a><a href="/mcp-server-development/"><b>MCP servers</b><span>Connect AI to your data</span></a><a href="/agent-ready-website/"><b>Agent-ready websites</b><span>Let AI agents use your site</span></a></div><div class="mcol"><p>Fix &amp; connect</p><a href="/vibe-code-cleanup/"><b>AI-built app cleanup</b><span>Lovable, Bolt, Replit, Cursor</span></a><a href="/software-modernization/"><b>Modernize old software</b><span>Rescue the old system</span></a><a href="/software-maintenance-services/"><b>Maintenance &amp; takeover</b><span>Someone keeps it running</span></a><a href="/api-integration/"><b>API integration</b><span>Make your software talk</span></a><a href="/custom-crm-dashboards/"><b>CRM &amp; dashboards</b><span>Your pipeline, your numbers</span></a></div><div class="mcol"><p>Good fit for</p><a href="/contractor-software-development/"><b>Contractors</b><span>Leads, jobs, crews, installs</span></a><a href="/denver-software-development/"><b>Denver businesses</b><span>Headquartered here</span></a><a href="/hire-developers/"><b>Teams that need developers</b><span>Add hands to your build</span></a></div></div></div>
+   <a href="/work/">Work</a>
+   <a href="/software-development-cost/">Cost</a>
+   <a href="/guides/">Guides</a>
+   <a href="/for-ai-agents/">AI Agents Start Here</a>
+  </nav>
+  <div class="hdr-cta">
+   <a class="hdr-phone" href="tel:+18004818638">1-800-481-8638</a>
+   <a class="btn btn-go btn-sm" href="/contact/">Start a Project</a>
+  </div>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
+ <div class="mnav-top"><a class="brand" href="/" aria-label="Toad Codes home"><img src="/assets/logo.svg" alt="Toad Codes" width="280" height="46"></a><button class="mnav-x" type="button" aria-label="Close menu">&times;</button></div>
+ <div class="mnav-body">
+  <button class="macc" type="button" aria-expanded="false" aria-controls="mg0">Build</button><div class="mgroup" id="mg0"><a href="/custom-software-development/">Custom software</a><a href="/web-app-development/">Web apps</a><a href="/mobile-app-development/">Mobile apps</a><a href="/saas-mvp-development/">SaaS &amp; MVPs</a><a href="/custom-website-development/">Websites</a><a href="/ecommerce-development/">E-commerce</a><a href="/game-vr-development/">Games, VR &amp; 3D</a></div><button class="macc" type="button" aria-expanded="false" aria-controls="mg1">AI</button><div class="mgroup" id="mg1"><a href="/ai-agent-development/">AI agents</a><a href="/ai-chatbot-development/">AI chatbots</a><a href="/ai-voice-agent-development/">AI voice agents</a><a href="/ai-automation/">AI automation</a><a href="/mcp-server-development/">MCP servers</a><a href="/agent-ready-website/">Agent-ready websites</a></div><button class="macc" type="button" aria-expanded="false" aria-controls="mg2">Fix &amp; connect</button><div class="mgroup" id="mg2"><a href="/vibe-code-cleanup/">AI-built app cleanup</a><a href="/software-modernization/">Modernize old software</a><a href="/software-maintenance-services/">Maintenance &amp; takeover</a><a href="/api-integration/">API integration</a><a href="/custom-crm-dashboards/">CRM &amp; dashboards</a></div><button class="macc" type="button" aria-expanded="false" aria-controls="mg3">Good fit for</button><div class="mgroup" id="mg3"><a href="/contractor-software-development/">Contractors</a><a href="/denver-software-development/">Denver businesses</a><a href="/hire-developers/">Teams that need developers</a></div>
+  <div class="mflat">
+   <a href="/work/">Work &amp; Live Demos</a>
+   <a href="/software-development-cost/">Cost Calculator</a>
+   <a href="/guides/">Guides</a>
+   <a href="/for-ai-agents/">AI Agents Start Here</a>
+   <a href="/about/">About</a>
+   <a href="/contact/">Contact</a>
+  </div>
+  <div class="mphone"><small>Talk to a developer</small><a href="tel:+18004818638">1-800-481-8638</a></div>
+  <a class="btn btn-go" style="width:100%" href="/contact/">Start a Project</a>
+ </div>
+</div>
+<main id="main">
+<section class="hero"><div class="wrap"><div><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › MCP Server Development</nav><span class="eyebrow">MCP server development</span><h1>MCP Server Development, <span class="hl">On Your Terms.</span></h1><p class="sub">Let Claude or ChatGPT use your business data, through a menu you control.</p><div class="hero-ctas"><a class="btn btn-go" href="tel:+18004818638"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z" fill="currentColor"/></svg>Call 1-800-481-8638</a><a class="btn btn-line" href="#start">Get a Free Blueprint <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><div class="trust"><span>You own the code</span><span>Fixed scope in writing</span><span>Denver HQ · worldwide builds</span></div></div><div class="hero-art"><div class="toadstage" aria-hidden="true"><img class="big" src="/assets/toad-hero.svg" alt="" width="420" height="420" fetchpriority="high"><span class="float-code a">registerTool()</span><span class="float-code b">scope: orders:read</span><span class="float-code c">log(tool_call)</span></div></div></div></section>
+<section><div class="wrap">
+<div class="answer"><b>MCP server development</b> means building a small, controlled doorway between an AI assistant and your business data. The Model Context Protocol is an open standard, so one server can work with several assistants, including Claude and ChatGPT. We design which questions the assistant may ask, which actions it may take, who is signed in, and what gets logged.</div>
+<div class="sec-head"><span class="kicker">Plain English</span><h2>What you are actually buying</h2><p class="lead">An MCP server is a short menu of named actions. The assistant reads the menu and picks from it. It cannot do anything that is not on the menu.</p></div>
+<div class="grid3">
+<div class="card"><div class="ico">R</div><h3>Ask your data</h3><p>"Which invoices are past 30 days?" "What is the status of order 10482?" The server runs a fixed, safe lookup and returns the answer.</p></div>
+<div class="card"><div class="ico">W</div><h3>Do small jobs</h3><p>"Draft a follow-up for this lead." "Add a note to this job." Each action is named, limited and logged.</p></div>
+<div class="card"><div class="ico">#</div><h3>Stay in your lane</h3><p>The assistant sees only what the signed-in person is allowed to see. A new hire's assistant gets a smaller menu than the owner's.</p></div>
+</div>
+<p style="margin-top:18px">New to the idea? Start with <a href="/guides/what-is-an-mcp-server/">what an MCP server is, for business owners</a>. The rest of this page is for people deciding whether to build one, and what to ask for.</p>
+</div></section>
+
+<section class="sec-white"><div class="wrap">
+<div class="sec-head"><span class="kicker">First, the free option</span><h2>When an existing server is enough</h2><p class="lead">We would rather tell you not to build than build something you did not need.</p></div>
+<div class="tbl-wrap"><table class="cmp"><thead><tr><th>Your situation</th><th>Usually the right move</th></tr></thead><tbody>
+<tr><td>The tool you use already offers an MCP connection</td><td>Try that first. Test it on real questions for a week. Many needs end here.</td></tr>
+<tr><td>You only need one-way answers from files or a spreadsheet</td><td>Upload the files, or use the assistant's built-in file features. No server needed.</td></tr>
+<tr><td>The tool has an API but no MCP server</td><td>A thin custom server over that API. Small, often quick, and a good first project.</td></tr>
+<tr><td>Your data lives in a database or an internal app</td><td>Custom server with its own sign-in and per-user limits. This is the main reason to hire a developer.</td></tr>
+<tr><td>You want customers, not staff, to reach your data through their assistant</td><td>Custom server plus a public-facing security design. Scope carefully. Often paired with an <a href="/agent-ready-website/">agent-ready website</a>.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section><div class="wrap split">
+<div class="prose"><span class="kicker">The design that matters</span><h2>Read tools, write tools, and the line between</h2>
+<p>Every tool on the menu is either a <b>read tool</b> (looks something up, changes nothing) or a <b>write tool</b> (creates, edits, sends, deletes). Treat them as different risk classes.</p>
+<ul class="checks"><li>Ship read tools first. They teach you what people actually ask.</li><li>Make write tools narrow: "add a note" beats "update any field".</li><li>Anything that sends money, deletes data or messages a customer needs a human to approve inside the assistant.</li><li>Return less than the database holds. Drop fields the question never needs.</li></ul>
+<h3>Sign-in and scopes</h3>
+<p>The server should know who is asking and act as that person, not as an all-powerful service account. Use scopes such as <i>orders:read</i> and <i>orders:write</i> so access can be granted in pieces and revoked fast. For a server shared across a team, the protocol's HTTP transport is the usual route, with OAuth-based sign-in. Check the current authorization section of the spec at modelcontextprotocol.io before you commit to a design; this part has moved between revisions.</p>
+<h3>Prompt injection</h3>
+<p>Text the assistant reads can contain instructions: a support email, a customer note, a web page. If a tool returns that text, the assistant may follow it. Defenses that hold up: keep write tools narrow, require approval for risky actions, mark returned text as data, and never let one tool's output choose another tool's destination without a check. No filter is perfect, so the design assumes some injection will get through.</p>
+<h3>Logs</h3>
+<p>Record who called which tool, with what inputs, and what came back. Keep it somewhere you can search. When a customer asks "why did the assistant say that," the log is the answer.</p></div>
+<div><p class="note" style="margin:0 0 8px">TypeScript: one read-only tool, official SDK</p><div class="codewin"><div class="codewin-bar"><i></i><i></i><i></i><span>server.ts</span></div><pre><code>import { McpServer } from "@modelcontextprotocol/server";
+import { serveStdio } from "@modelcontextprotocol/server/stdio";
+import { z } from "zod";
+
+function createServer() {
+  const server = new McpServer({ name: "shop-orders", version: "1.0.0" });
+
+  server.registerTool(
+    "get_order_status",
+    {
+      description: "Look up one order's status by order number. Read-only.",
+      inputSchema: z.object({
+        orderNumber: z.string().regex(/^[A-Z0-9-]{6,20}$/)
+          .describe("Order number from the customer's email"),
+      }),
+    },
+    async ({ orderNumber }) =&gt; {
+      const order = await findOrder(orderNumber); // your read-only query
+      if (!order) {
+        return {
+          content: [{ type: "text", text: "No order with that number." }],
+          isError: true,
+        };
+      }
+      return {
+        content: [{ type: "text",
+          text: `Order ${order.number}: ${order.status}` }],
+      };
+    },
+  );
+  return server;
+}
+
+serveStdio(createServer, { onerror: (e) =&gt; console.error(e) });</code></pre></div>
+<p class="note" style="margin-top:10px">Follows the TypeScript quickstart at modelcontextprotocol.io as of December 2026. <code>findOrder</code> is yours. This version runs locally over stdio; a team-wide server runs over HTTP behind sign-in. Log to stderr, never stdout, which carries the protocol.</p></div></div></section>
+
+<section class="sec-soft"><div class="wrap split">
+<div class="prose"><span class="kicker">Keeping up</span><h2>Protocol revisions, in one paragraph</h2>
+<p>MCP versions are dated. According to the project's own versioning page, the current revision as of December 2026 is 2026-07-28, and clients and servers may support several revisions at once. Older clients still open with the earlier handshake, so a server should answer both. The current SDK helpers handle that negotiation for you, which is one reason to build on the official SDK instead of hand-rolling the protocol. Budget a little time each year to move revisions; we write that into the handover notes.</p>
+<h2>Price and timing</h2>
+<p>Small integrations and read-only servers are often far less than a full custom build. Larger servers with sign-in, write tools and approvals are scoped individually. Either way: scoped after a free call, fixed price in writing before work starts. You own the code, the accounts and the docs. Related work: <a href="/api-integration/">API integration</a>, <a href="/ai-agent-development/">AI agent development</a>, <a href="/ai-automation/">AI automation</a>.</p></div>
+<div class="prose"><span class="kicker">Before you hire anyone</span><h2>Seven questions to ask any MCP developer</h2>
+<ol class="steps"><li><h3>Which tools are read and which write?</h3><p>You want the list in writing.</p></li><li><h3>Who is the assistant acting as?</h3><p>The signed-in person, not a master account.</p></li><li><h3>What does a bad tool result do?</h3><p>Ask how prompt injection is handled.</p></li><li><h3>Where are the logs, and who can read them?</h3><p>Searchable, and yours.</p></li><li><h3>Which protocol revision is targeted?</h3><p>And how upgrades work.</p></li><li><h3>What can you turn off in a hurry?</h3><p>A kill switch per tool.</p></li><li><h3>Who owns the code and hosting?</h3><p>You do.</p></li></ol></div>
+</div></section>
+<section class="sec-white"><div class="wrap prose">
+<span class="kicker">Example, clearly labeled</span><h2>A first project that usually makes sense</h2>
+<p>An invented example: a distributor's staff spend hours a week answering "where is my order" by logging into a portal. A first server has two read tools, <i>get_order_status</i> and <i>find_orders_by_customer</i>, both limited to the signed-in rep's accounts. No write tools. Every call is logged. After a month the team reads the log, sees what they really ask, and decides whether to add a tool to draft a customer email. The draft stays a draft until a person sends it.</p>
+<p>That is the pattern we like: small, read-first, measured, then widened. Want to talk through yours? <a href="/contact/">Start a project</a> or call <a href="tel:+18004818638">1-800-481-8638</a>.</p>
+</div></section><section class="sec-soft"><div class="wrap split"><div class="prose"><span class="kicker">Next step</span><h2 style="margin-top:0">Tell us what you have. We&#x27;ll tell you what we&#x27;d do.</h2><ol class="steps"><li><h3>You send the short version</h3><p>Two sentences is plenty. Rough is fine.</p></li><li><h3>We talk it through, free</h3><p>If something off the shelf fits better, we say so.</p></li><li><h3>You get scope and price in writing</h3><p>Fixed before any code starts. Yours to keep either way.</p></li></ol><h3>Related</h3><ul class="checks"><li><a href="/api-integration/">API integration</a></li><li><a href="/ai-agent-development/">AI agents</a></li><li><a href="/ai-automation/">AI automation</a></li><li><a href="/guides/how-to-build-an-ai-agent/">How to Build an AI Agent for Business (7 Steps)</a></li></ul><h3>Sources</h3><ul class="srcs"><li><a href="https://modelcontextprotocol.io/docs/develop/build-server" rel="noopener" target="_blank">Model Context Protocol: build a server</a></li><li><a href="https://modelcontextprotocol.io/specification/versioning" rel="noopener" target="_blank">Model Context Protocol: versioning</a></li></ul></div><div class="formcard" id="start"><h2 class="fh">Scope your MCP server</h2><p class="note" style="margin-top:-4px">Tell us what you need. A developer replies within one business day.</p>
+<form data-tc-form data-form-name="start" novalidate>
+<div class="fgrid">
+ <div><label class="f" for="start-n">Name</label><input class="inp" id="start-n" name="name" autocomplete="name" placeholder="Your name" required></div>
+ <div><label class="f" for="start-c">Company</label><input class="inp" id="start-c" name="company" autocomplete="organization" placeholder="Company (optional)"></div>
+ <div><label class="f" for="start-e">Email</label><input class="inp" id="start-e" name="email" type="email" autocomplete="email" placeholder="you@company.com"></div>
+ <div><label class="f" for="start-p">Phone</label><input class="inp" id="start-p" name="phone" type="tel" autocomplete="tel" placeholder="Phone"></div>
+ <div class="full"><label class="f" for="start-t">Project type</label><select class="inp" id="start-t" name="type"><option value="">What are we building?</option><option value="website">Custom website</option><option value="webapp">Web application</option><option value="mobile">Mobile app</option><option value="agent">AI agent</option><option value="chatbot">AI chatbot</option><option value="voice">AI voice agent</option><option value="automation" selected>Automation / integration / MCP</option><option value="saas">SaaS / MVP</option><option value="crm">CRM / dashboard</option><option value="store">E-commerce</option><option value="game">Game / VR / 3D</option><option value="rescue">Fix an AI-built app</option><option value="maintain">Maintenance / take over an app</option><option value="modernize">Modernize old software</option><option value="other">Something else</option></select></div>
+ <div class="full"><label class="f" for="start-s">What should it do?</label><textarea class="inp" id="start-s" name="summary" placeholder="Describe the problem, the people who'll use it, and any software it needs to connect to."></textarea></div>
+</div>
+<input type="hidden" name="source" value="">
+<input type="hidden" name="js_check" value="">
+<div class="hp" aria-hidden="true"><label>Leave empty<input name="_honey" tabindex="-1" autocomplete="off"></label><label>Website<input name="website_url" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn btn-go" type="submit" style="width:100%;margin-top:14px">Send my project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="fstat" role="status" aria-live="polite"></div>
+<p class="fnote">No spam, no list-selling. See our <a href="/privacy/">privacy policy</a>. Prefer to talk? <a href="tel:+18004818638">1-800-481-8638</a></p>
+</form></div></div></section>
+<section class="sec-white" id="faq"><div class="wrap"><div class="sec-head"><span class="kicker">Straight answers</span><h2>Frequently asked questions</h2></div><div class="faq"><details><summary>What is MCP server development?</summary><div>Building a controlled connection that lets an AI assistant read data from, or take limited actions in, your business systems through named tools, with sign-in and logs.</div></details><details><summary>Do I need a custom MCP server, or is an existing one enough?</summary><div>If the tool you use already offers one and it covers your questions, use it. Custom makes sense when your data sits in a database or internal app, or needs per-user limits.</div></details><details><summary>What is the difference between read tools and write tools?</summary><div>Read tools look things up and change nothing. Write tools create, edit, send or delete. We ship read tools first and put approvals on risky write tools.</div></details><details><summary>How do you handle prompt injection?</summary><div>We keep write tools narrow, require approval for risky actions, treat returned text as data and log every call. No filter is perfect, so the design limits the damage.</div></details><details><summary>Can ChatGPT and Claude both use the same server?</summary><div>MCP is an open standard, so one server can serve several assistants. Which assistants and plans support it changes, so check their current documentation.</div></details><details><summary>How much does it cost?</summary><div>Small integrations and read-only servers are often far less than a full custom build. Larger servers are scoped individually. Fixed price in writing before work starts.</div></details><details><summary>Who owns the server?</summary><div>You do: the code, hosting accounts and documentation.</div></details></div></div></section>
+<section class="cta-band" style="padding:40px 0"><div class="wrap"><div><h2>Got something that needs coding?</h2><p>Tell us what it should do. We'll tell you how we'd build it — free.</p></div><div class="hero-ctas" style="margin:0"><a class="btn btn-ink" href="tel:+18004818638"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z" fill="currentColor"/></svg>Call 1-800-481-8638</a><a class="btn btn-line" href="/contact/">Start a Project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></section>
+</main>
+<footer class="ftr">
+ <div class="wrap">
+  <div class="fcols">
+   <div class="fbrand"><a class="brand" href="/" aria-label="Toad Codes home"><img src="/assets/logo.svg" alt="Toad Codes" width="280" height="46" loading="lazy"></a>
+    <p style="margin-top:14px">Custom software, websites, apps and AI agents. Headquartered in Denver, building for clients worldwide.</p>
+    <p style="margin:0"><a href="tel:+18004818638">1-800-481-8638</a><br><span style="color:var(--muted);font-weight:500">1001 Bannock St #660, Denver, CO 80204</span></p>
+   </div>
+   <div><h4>Build</h4><ul><li><a href="/custom-software-development/">Custom software</a></li><li><a href="/web-app-development/">Web apps</a></li><li><a href="/mobile-app-development/">Mobile apps</a></li><li><a href="/saas-mvp-development/">SaaS &amp; MVPs</a></li><li><a href="/custom-website-development/">Websites</a></li><li><a href="/ecommerce-development/">E-commerce</a></li><li><a href="/game-vr-development/">Games, VR &amp; 3D</a></li></ul></div><div><h4>AI</h4><ul><li><a href="/ai-agent-development/">AI agents</a></li><li><a href="/ai-chatbot-development/">AI chatbots</a></li><li><a href="/ai-voice-agent-development/">AI voice agents</a></li><li><a href="/ai-automation/">AI automation</a></li><li><a href="/mcp-server-development/">MCP servers</a></li><li><a href="/agent-ready-website/">Agent-ready websites</a></li></ul></div><div><h4>Fix &amp; connect</h4><ul><li><a href="/vibe-code-cleanup/">AI-built app cleanup</a></li><li><a href="/software-modernization/">Modernize old software</a></li><li><a href="/software-maintenance-services/">Maintenance &amp; takeover</a></li><li><a href="/api-integration/">API integration</a></li><li><a href="/custom-crm-dashboards/">CRM &amp; dashboards</a></li></ul></div>
+   <div><h4>Company</h4><ul><li><a href="/contractor-software-development/">Contractors</a></li><li><a href="/denver-software-development/">Denver businesses</a></li><li><a href="/hire-developers/">Teams that need developers</a></li>
+    <li><a href="/work/">Work &amp; live demos</a></li><li><a href="/software-development-cost/">Cost calculator</a></li><li><a href="/guides/">Guides</a></li><li><a href="/for-ai-agents/">For AI agents</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://eyetoad.com/">Need marketing? Eye To Ad Media</a></li>
+   </ul></div>
+  </div>
+  <div class="fbot"><span>&copy; <span data-year>2026</span> Toad Codes by Eye To Ad Media. All rights reserved.</span><span><a href="/privacy/">Privacy</a> · <a href="/llms.txt">llms.txt</a> · <a href="/agents.json">agents.json</a> · <a href="/sitemap.xml">Sitemap</a></span></div>
+ </div>
+ <div class="heartline"><a href="https://eyetoad.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#e11d48"/></svg>Need a website?</a></div>
+</footer>
+<div class="mbar" aria-label="Quick contact"><a href="tel:+18004818638"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z" fill="currentColor"/></svg>Call now</a><a href="#start">Free blueprint <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<script src="/assets/tc.js?v=2.0" defer></script>
+</body>
+</html>
