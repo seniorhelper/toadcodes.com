@@ -370,7 +370,7 @@
       "url": "https://www.toadcodes.com/vibe-code-cleanup/",
       "summary": "Vibe code cleanup is a developer review and repair of an app built mostly with AI tools like Lovable, Bolt, Replit, Base44 or Cursor. We keep what works, fix the dangerous parts first (exposed keys, open data, unverified payments), and hand back code, accounts and notes you own. Scope and fixed price come before any work starts.",
       "typical_planning_window": "scoped after a free call",
-      "intake_type": "modernize",
+      "intake_type": "rescue",
       "faq": [
         {
           "q": "What is vibe code cleanup?",
@@ -408,7 +408,7 @@
       "url": "https://www.toadcodes.com/ai-chatbot-development/",
       "summary": "AI chatbot development is building a website chatbot trained on your own business content so it answers accurately and moves visitors toward a booked call. Our sales-trained knowledge-base bot is about $10,000. The difference is the sales training: discovery questions, objection handling, and knowing when to stop selling and hand off to a person.",
       "typical_planning_window": "scoped after a free call",
-      "intake_type": "agent",
+      "intake_type": "chatbot",
       "faq": [
         {
           "q": "How much does a custom AI chatbot cost?",
@@ -446,7 +446,7 @@
       "url": "https://www.toadcodes.com/ai-voice-agent-development/",
       "summary": "AI voice agent development is building a phone assistant that answers calls, asks the right questions, books or routes the job and hands off to a person when it should. We start with inbound calls: the missed-call problem is real and the rules are simpler. A good agent says it is AI, never traps callers and always has a way out to a human.",
       "typical_planning_window": "scoped after a free call",
-      "intake_type": "agent",
+      "intake_type": "voice",
       "faq": [
         {
           "q": "What is an AI voice agent?",
@@ -590,7 +590,7 @@
       "url": "https://www.toadcodes.com/software-maintenance-services/",
       "summary": "Software maintenance services keep an app or website running after launch: security updates, dependency upgrades, certificate and domain renewals, store-rule compliance, monitoring, backups and small fixes. We will also take over software someone else built, but only if a takeover audit says it is healthy enough to carry. If it is not, we tell you what it would take.",
       "typical_planning_window": "scoped after a free call",
-      "intake_type": "modernize",
+      "intake_type": "maintain",
       "faq": [
         {
           "q": "What do software maintenance services include?",

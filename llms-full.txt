@@ -84,7 +84,7 @@ See how ⇄
 
 ### API Integration
 Make your software talk
-See how 01
+See how [$]
 
 ### E-commerce Development
 Shopify and custom checkouts
@@ -102,22 +102,22 @@ Why Toad Codes
 
 ## Six reasons clients pick Toad Codes.
 
-02
+01
 
 ### You can run our code right here
 The terminal above, the Build Blueprint and the live playground are real software on this site. You don't have to take our word for it. You can test it.
 
-03
+02
 
 ### Built for humans and their AI agents
 Our services are published in a machine-readable catalog so AI assistants can scope a project for you. Ask your assistant to try it.
 
-04
+03
 
 ### Owned, not rented
 Your repository, your hosting accounts, your domain, your documentation. Websites can even be subscribe-to-own from $99/mo.
 
-$
+04
 
 ### Built by people who've sold for a living
 Our founder ran sales teams for multi-million-dollar plumbing and remodeling companies before writing code full time. Software here gets judged on whether it makes or saves money.
