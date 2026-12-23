@@ -1,6 +1,6 @@
 {
   "provider": "Toad Codes",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "currency": "USD",
   "service_area": "Worldwide (headquartered in Denver, Colorado, US)",
   "services": [
@@ -615,6 +615,142 @@
         {
           "q": "What if the app is not worth saving?",
           "a": "We say so and explain the options, including leaving it alone."
+        }
+      ]
+    },
+    {
+      "id": "webxr-development",
+      "name": "WebXR Development",
+      "url": "https://www.toadcodes.com/webxr-development/",
+      "summary": "WebXR development means building VR and AR that opens from a web address. A Meta Quest owner taps Enter VR in the headset browser; everyone else gets the same scene as ordinary 3D. There is no app to install and no store review before an update. Support varies by device, iPhone most of all.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "game",
+      "faq": [
+        {
+          "q": "Can you put VR on a website without an app?",
+          "a": "Yes. With WebXR, a supporting headset browser can enter an immersive session straight from the page. Visitors on other devices can see the same scene as regular 3D."
+        },
+        {
+          "q": "Does WebXR work on iPhone?",
+          "a": "Safari on iOS does not support WebXR as of December 2026, according to caniuse. Plan a touch-controlled 3D version for iPhone visitors, or a native app if camera AR is essential."
+        },
+        {
+          "q": "Does WebXR work on Meta Quest?",
+          "a": "Yes. The Quest browser is the main target for most WebXR projects, and Meta publishes documentation for it, including hand tracking and mixed reality."
+        },
+        {
+          "q": "WebXR vs native: which is cheaper?",
+          "a": "It depends on scope. A link skips store submission and per-platform packaging. A native build gives more performance headroom. The art and design work is often similar."
+        },
+        {
+          "q": "Can a WebXR site go into a store later?",
+          "a": "Some web apps can be packaged for stores, but a performance-heavy game may need a native rebuild. Decide early if a store is a likely goal."
+        },
+        {
+          "q": "How much does a WebXR developer cost?",
+          "a": "Larger custom builds typically run $30,000 to $100,000+. Smaller work is scoped after a free call, with a fixed price in writing before work starts."
+        }
+      ]
+    },
+    {
+      "id": "vr-game-development",
+      "name": "VR Game Development",
+      "url": "https://www.toadcodes.com/vr-game-development/",
+      "summary": "VR game development is designing, building, testing and releasing a game for a headset such as Meta Quest. The sensible order is a small playable prototype first, tested on the real device with people who get queasy easily, then a fixed scope for the full game. Comfort and controls are decided early, not patched in.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "game",
+      "faq": [
+        {
+          "q": "How do we start a VR game project?",
+          "a": "With a free call, then a small playable prototype of the core action. You test it for fun and comfort before agreeing a full scope."
+        },
+        {
+          "q": "Do you build for the Meta Horizon Store?",
+          "a": "We can prepare a Quest build and submission materials, designed around Meta's published checks. Meta decides approval, so nobody can honestly promise it."
+        },
+        {
+          "q": "Can a game use hands with no controllers?",
+          "a": "Yes, for many designs. Slow or deliberate actions suit hands well. Fast, precise or long-grip actions often feel better with controllers."
+        },
+        {
+          "q": "How do you reduce motion sickness?",
+          "a": "Keep frame rate steady, never move the camera against the player's head, default to seated play, and test early with sensitive players. No method removes it for everyone."
+        },
+        {
+          "q": "How long does a VR game take?",
+          "a": "It depends on content more than code. We give a written plan with stages after the prototype, not a guess before it."
+        },
+        {
+          "q": "Who owns the game?",
+          "a": "You do: the code, accounts and documentation, with scope fixed in writing. Third-party engines, fonts or assets keep their own licenses, and we list them."
+        }
+      ]
+    },
+    {
+      "id": "3d-website-development",
+      "name": "3D Website Development",
+      "url": "https://www.toadcodes.com/3d-website-development/",
+      "summary": "3D website development adds real-time, interactive graphics to a web page, usually with WebGL and a library such as three.js. Done well, the words load first as normal HTML, the 3D arrives after, and visitors without it still get the message. Done badly, it is a very pretty loading spinner.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "website",
+      "faq": [
+        {
+          "q": "Are 3D websites bad for SEO?",
+          "a": "Not by themselves. Problems start when the words, links or prices exist only inside the 3D canvas, or when heavy files delay the page. Keep content in HTML and load 3D after."
+        },
+        {
+          "q": "What does a three.js developer do?",
+          "a": "Builds interactive 3D in the browser: loading models, lighting, camera and controls, product options and the performance work that keeps it smooth on phones."
+        },
+        {
+          "q": "Will a 3D product configurator work on phones?",
+          "a": "It can, if it is budgeted for phones from the start. Smaller textures, fewer draw calls and touch controls matter more than the desktop demo."
+        },
+        {
+          "q": "Do you make the 3D models?",
+          "a": "We can, or we can work from your CAD or design files. CAD exports usually need cleanup and simplifying before they are fit for the web."
+        },
+        {
+          "q": "What happens if WebGL is not available?",
+          "a": "The page shows a still image and the same text and buttons. Nobody should need a graphics card to find your phone number."
+        },
+        {
+          "q": "How much does an interactive 3D website cost?",
+          "a": "Websites start from $99 a month on a subscribe-to-own plan, but custom 3D is priced separately after a free call. Larger custom builds typically run $30,000 to $100,000+."
+        }
+      ]
+    },
+    {
+      "id": "game-development-cost",
+      "name": "Game Development Cost",
+      "url": "https://www.toadcodes.com/game-development-cost/",
+      "summary": "Game development cost depends mostly on how much content you need, how good it must look, how many platforms it ships on and whether people play together online. Published VR figures we checked run from about $10,000 to over $1 million. A playable prototype is the cheapest way to find your number.",
+      "typical_planning_window": "scoped after a free call",
+      "intake_type": "game",
+      "faq": [
+        {
+          "q": "How much does it cost to make a game?",
+          "a": "It depends on content, art, platforms and multiplayer. A small single-mechanic game and a store-ready commercial title can differ by many times. Start by writing the feature list."
+        },
+        {
+          "q": "How much does it cost to make a VR game?",
+          "a": "Published figures we checked in December 2026 start around $10,000 for basic games and pass $1 million for the largest. The table on this page links each source."
+        },
+        {
+          "q": "How much does it cost to make a mobile game?",
+          "a": "The same drivers apply. We have not verified a reliable set of mobile ranges, so we do not print one. Larger custom builds with us typically run $30,000 to $100,000+."
+        },
+        {
+          "q": "What is the cheapest way to test a game idea?",
+          "a": "A prototype of the core action with placeholder art, tried by real players on the real device."
+        },
+        {
+          "q": "What costs continue after launch?",
+          "a": "Developer account fees, store shares, servers, updates for new devices and operating systems, support and marketing."
+        },
+        {
+          "q": "Why do quotes differ so much?",
+          "a": "Usually they describe different games. Give every studio the same written scope, and ask what is excluded."
         }
       ]
     }

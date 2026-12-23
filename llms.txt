@@ -30,6 +30,10 @@
 - [Agent-Ready Website](https://www.toadcodes.com/agent-ready-website/): Agent-ready website work graded by evidence: what is proven, experimental or hype. llms.txt, WebMCP, structured data and a free 10-point score.
 - [Contractor Software Development](https://www.toadcodes.com/contractor-software-development/): Contractor software development from a former plumbing and remodeling sales manager. When to buy Jobber, bolt on or build, plus a break-even tool.
 - [Software Maintenance Services](https://www.toadcodes.com/software-maintenance-services/): Software maintenance services and app support: updates, monitoring, certificates, backups, store rules. We take over existing apps after a takeover audit.
+- [WebXR Development](https://www.toadcodes.com/webxr-development/): WebXR development company for VR that opens from a link, no app install. Device support for Quest and iPhone, budgets, code and a decision tool.
+- [VR Game Development](https://www.toadcodes.com/vr-game-development/): VR game development company with a comfort-first, hands-first method. Prototype before the full budget, Meta Quest store facts and builds to play.
+- [3D Website Development](https://www.toadcodes.com/3d-website-development/): 3D website development with three.js that keeps text in HTML, loads fast and has fallbacks. Configurators, showrooms and a 3D weight budget tool.
+- [Game Development Cost](https://www.toadcodes.com/game-development-cost/): Game development cost explained: published VR game ranges with sources, what drives price, hidden fees, cutting scope and a free scope builder.
 
 ## Tools
 - [Build Blueprint](https://www.toadcodes.com/software-development-cost/): planning estimate for phases, timeline window and starting price
@@ -46,6 +50,13 @@
 - [What is an MCP server](https://www.toadcodes.com/guides/what-is-an-mcp-server/): What is an MCP server? A plain-English guide for business owners: analogies, six uses by department, risks, questions to ask and a do-you-need-one path.
 - [AI receptionist: build vs buy](https://www.toadcodes.com/guides/ai-receptionist-build-vs-buy/): AI receptionist build vs buy: published vendor prices checked December 2026, a decision tree, hidden costs, vendor questions and a 90-day test plan.
 - [Who owns the code](https://www.toadcodes.com/guides/who-owns-the-code/): Who owns the code in a software development contract? US copyright basics, 12 things to put in writing, accounts to own, red flags, handover checklist.
+- [VR motion sickness](https://www.toadcodes.com/blog/vr-motion-sickness/): Why does VR make you sick? Ride a slow boardwalk, switch on five comfort settings, and watch the gap between your eyes and inner ear shrink live.
+- [Prompt injection](https://www.toadcodes.com/blog/prompt-injection/): What is prompt injection? Send a harmless trick through a simulated AI inbox, switch safeguards on and off, and see which ones hold and which leak.
+- [Procedural generation](https://www.toadcodes.com/blog/procedural-generation/): Procedural generation explained with a live island. Type a seed, peel the layers apart, and read the code that built it. Then walk an endless map.
+- [Why apps feel slow](https://www.toadcodes.com/blog/why-apps-feel-slow/): Why is my app slow? Tap a pretend checkout, freeze it, fix it and watch felt time against real time. Then find your own cause in ten minutes.
+- [Game frame budget](https://www.toadcodes.com/blog/game-frame-budget/): What a frame budget is and how games hit 60, 72 and 90 fps. Load a pond with 2,000 toads and measure what drawing them costs on your own device.
+- [How LLMs pick words](https://www.toadcodes.com/blog/how-llms-pick-words/): How does an LLM work? Steer a toy word river, turn the temperature, drop the gates and see why chatbots guess, and what grounding does about it.
+- [Play our VR pond game](https://www.toadcodes.com/play/): Play Hushpond free in your browser or VR headset. Hold still, gather shy fireflies, fill glowing glass jars and wake a moonlit pond. No timer, no install.
 
 ## Machine-readable
 - [agents.json](https://www.toadcodes.com/agents.json): services, starting points, intake rules for AI agents

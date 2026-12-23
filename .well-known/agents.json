@@ -123,6 +123,30 @@
       "name": "Software Maintenance Services",
       "summary": "Someone keeps it running",
       "url": "https://www.toadcodes.com/software-maintenance-services/"
+    },
+    {
+      "id": "webxr-development",
+      "name": "WebXR Development",
+      "summary": "VR from a link, no install",
+      "url": "https://www.toadcodes.com/webxr-development/"
+    },
+    {
+      "id": "vr-game-development",
+      "name": "VR Game Development",
+      "summary": "Meta Quest, seated, hands-first",
+      "url": "https://www.toadcodes.com/vr-game-development/"
+    },
+    {
+      "id": "3d-website-development",
+      "name": "3D Website Development",
+      "summary": "three.js that loads fast",
+      "url": "https://www.toadcodes.com/3d-website-development/"
+    },
+    {
+      "id": "game-development-cost",
+      "name": "Game Development Cost",
+      "summary": "What really drives it",
+      "url": "https://www.toadcodes.com/game-development-cost/"
     }
   ],
   "published_starting_points": [
@@ -190,9 +214,11 @@
     "llms_full_txt": "https://www.toadcodes.com/llms-full.txt",
     "for_agents_page": "https://www.toadcodes.com/for-ai-agents/",
     "sitemap": "https://www.toadcodes.com/sitemap.xml",
+    "blog_feed": "https://www.toadcodes.com/blog/feed.xml",
+    "play_demo": "https://www.toadcodes.com/play/",
     "agents_md": "https://www.toadcodes.com/agents.md"
   },
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "webmcp": {
     "note": "In browsers that support WebMCP, every page registers these tools. None can submit a form or commit to a price.",
     "tools": [
@@ -221,6 +247,30 @@
     {
       "title": "Who owns the code",
       "url": "https://www.toadcodes.com/guides/who-owns-the-code/"
+    },
+    {
+      "title": "VR motion sickness",
+      "url": "https://www.toadcodes.com/blog/vr-motion-sickness/"
+    },
+    {
+      "title": "Prompt injection",
+      "url": "https://www.toadcodes.com/blog/prompt-injection/"
+    },
+    {
+      "title": "Procedural generation",
+      "url": "https://www.toadcodes.com/blog/procedural-generation/"
+    },
+    {
+      "title": "Why apps feel slow",
+      "url": "https://www.toadcodes.com/blog/why-apps-feel-slow/"
+    },
+    {
+      "title": "Game frame budget",
+      "url": "https://www.toadcodes.com/blog/game-frame-budget/"
+    },
+    {
+      "title": "How LLMs pick words",
+      "url": "https://www.toadcodes.com/blog/how-llms-pick-words/"
     }
   ]
 }

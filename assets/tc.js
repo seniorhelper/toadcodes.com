@@ -1,4 +1,4 @@
-/* Toad Codes — site script v2.0 (no trackers, no third-party calls; forms post to our own lead server on submit) */
+/* Toad Codes — site script v3.0 (no trackers, no third-party calls; forms post to our own lead server on submit) */
 (function(){
 "use strict";
 var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -160,7 +160,7 @@ if(bp){
 
 /* ---------- code playground ---------- */
 var play=$("#play");
-if(play){
+if(play&&$("#play-src")){
   var ta=$("#play-src"), fr=$("#play-out");
   var PRESETS={
     toad:"<style>body{margin:0;height:100vh;display:grid;place-items:center;background:#f1f8ec;font-family:system-ui}\n.t{font-size:90px;cursor:pointer;transition:transform .2s}\n.t:hover{transform:translateY(-14px)}</style>\n<div class=\"t\" onclick=\"this.textContent=this.textContent==='🐸'?'🦗':'🐸'\">🐸</div>\n<p>Click the toad. Edit me on the left.</p>",
@@ -294,5 +294,40 @@ $$("[data-year]").forEach(function(y){y.textContent=new Date().getFullYear();});
       if(i.assistant){q.set("source",String(i.assistant).slice(0,80));var s=f&&f.querySelector('[name="source"]');if(s)s.value=String(i.assistant).slice(0,80);}
       if(f) f.scrollIntoView({block:"center"});
       return JSON.stringify({status:f?"Form filled on this page, waiting for the person to review and press Send":"Open the link to review and send",link:"https://www.toadcodes.com/contact/?"+q.toString(),phone:"+1-800-481-8638"});}});
+})();
+
+/* ---------- living logo: eyes follow the pointer, the tongue grabs the cursor off the wordmark ---------- */
+(function(){
+  var a=$(".hdr .brand"), s=a&&a.querySelector("svg.live"); if(!s) return;
+  var calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var pu=s.querySelector(".lp"), tg=s.querySelector(".lt"), cu=s.querySelector(".lc"), stub=s.querySelector(".ls"), hd=s.querySelector(".lm"), busy=false, raf=0;
+  if(calm) return;
+  addEventListener("pointermove",function(e){ if(raf) return; raf=requestAnimationFrame(function(){ raf=0;
+    var r=s.getBoundingClientRect(), dx=e.clientX-(r.left+r.width*.12), dy=e.clientY-(r.top+r.height*.35), d=Math.hypot(dx,dy)||1, k=Math.min(1,d/160);
+    pu.setAttribute("transform","translate("+(dx/d*5*k).toFixed(1)+" "+(dy/d*3*k).toFixed(1)+")"); }); },{passive:true});
+  function zap(){
+    if(busy||document.hidden) return; busy=true; var t0=performance.now(), X0=42, Y0=39, X1=311, Y1=27;
+    stub.style.opacity=0;
+    (function f(t){ var p=(t-t0)/900, o, cx=0, op=1;
+      if(p<.22) o=1-Math.pow(1-p/.22,3); else if(p<.3) o=1; else if(p<.56) o=1-Math.pow((p-.3)/.26,2); else o=0;
+      var x=X0+(X1-X0)*o, y=Y0+(Y1-Y0)*o, bow=Math.sin(o*Math.PI)*9;
+      tg.setAttribute("d","M"+X0+" "+Y0+"Q"+((X0+x)/2)+" "+((Y0+y)/2+bow)+" "+x+" "+y); tg.style.opacity=o>.01?1:0;
+      if(p>=.3&&p<.56){cx=x-X1;cu.setAttribute("transform","translate("+cx+" "+(y-Y1)+")");}
+      else if(p>=.56&&p<.8){op=0; hd.setAttribute("transform","translate(0 "+(Math.sin((p-.56)/.24*Math.PI)*1.6).toFixed(2)+")");}
+      else if(p>=.8){cu.removeAttribute("transform");hd.removeAttribute("transform");}
+      cu.style.opacity=op;
+      if(p<1) requestAnimationFrame(f); else {busy=false;stub.style.opacity="";cu.style.opacity="";tg.style.opacity=0;}
+    })(t0);
+  }
+  a.addEventListener("pointerenter",zap); a.addEventListener("focus",zap);
+  setTimeout(zap,5200);
+})();
+/* ---------- gentle reveal. Content is visible without JS and for reduced motion ---------- */
+(function(){
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var els=$$("main section:not(.hero) .card, main .pick a, main .show a, main .steps>li, main .hops>*").filter(function(x){return x.getBoundingClientRect().top>innerHeight*1.05;});
+  if(!els.length) return;
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);x.target.classList.add("rv-in");setTimeout(function(){x.target.classList.remove("rv","rv-in");x.target.style.transitionDelay="";},900);}});},{rootMargin:"0px 0px -6% 0px"});
+  els.forEach(function(x){var i=Array.prototype.indexOf.call(x.parentNode.children,x);x.classList.add("rv");x.style.transitionDelay=Math.min(i%4,3)*60+"ms";io.observe(x);});
 })();
 })();
